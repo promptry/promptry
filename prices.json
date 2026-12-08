@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-07",
-  "updated": "2026-12-07T19:06:04Z",
+  "version": "2026-12-08",
+  "updated": "2026-12-08T18:10:38Z",
   "source": "litellm",
   "mode": "replace",
   "rates": {
@@ -20157,6 +20157,12 @@
       "cached": 0.30002,
       "cache_write": 2.99999,
       "out": 15.00002
+    },
+    "databricks/system.ai.amazon-ergo-1-0": {
+      "in": 0.0,
+      "cached": 0.0,
+      "cache_write": 0.0,
+      "out": 0.0
     },
     "databricks/system.ai.claude-fable-5-2": {
       "in": 8.00002,
@@ -47501,6 +47507,12 @@
       "out": 0.0
     },
     "swiss-ai/apertus-8b-instruct": {
+      "in": 0.0,
+      "cached": 0.0,
+      "cache_write": 0.0,
+      "out": 0.0
+    },
+    "system.ai.amazon-ergo-1-0": {
       "in": 0.0,
       "cached": 0.0,
       "cache_write": 0.0,
