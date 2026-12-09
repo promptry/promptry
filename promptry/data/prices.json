@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-08",
-  "updated": "2026-12-08T18:10:38Z",
+  "version": "2026-12-09",
+  "updated": "2026-12-09T20:44:32Z",
   "source": "litellm",
   "mode": "replace",
   "rates": {
@@ -23,9 +23,9 @@
       "out": 0.0
     },
     "@cf/cloudflare/clef-flash": {
-      "in": 0.038000000000000006,
-      "cached": 0.019000000000000003,
-      "cache_write": 0.038000000000000006,
+      "in": 0.09,
+      "cached": 0.045,
+      "cache_write": 0.09,
       "out": 0.0
     },
     "@cf/cloudflare/clef-omni": {
@@ -778,12 +778,6 @@
       "cache_write": 0.11,
       "out": 0.35
     },
-    "GLM-5.4": {
-      "in": 1.4,
-      "cached": 0.26,
-      "cache_write": 1.4,
-      "out": 4.4
-    },
     "Gemma-3-4b-it-GGUF": {
       "in": 0.0,
       "cached": 0.0,
@@ -1144,12 +1138,6 @@
       "cache_write": 0.19999999999999998,
       "out": 1.2
     },
-    "MAI-Code-2-Flash": {
-      "in": 0.049999999999999996,
-      "cached": 0.005,
-      "cache_write": 0.049999999999999996,
-      "out": 0.25
-    },
     "MAI-Cyber-1-Flash": {
       "in": 0.6,
       "cached": 0.06,
@@ -1187,18 +1175,6 @@
       "out": 0.0
     },
     "MAI-Image-2.6-Flash": {
-      "in": 1.75,
-      "cached": 0.875,
-      "cache_write": 1.75,
-      "out": 0.0
-    },
-    "MAI-Image-2.7": {
-      "in": 5.0,
-      "cached": 2.5,
-      "cache_write": 5.0,
-      "out": 0.0
-    },
-    "MAI-Image-2.7-Flash": {
       "in": 1.75,
       "cached": 0.875,
       "cache_write": 1.75,
@@ -2512,12 +2488,6 @@
       "cache_write": 0.19999999999999998,
       "out": 1.15
     },
-    "Step-5": {
-      "in": 1.0,
-      "cached": 0.09999999999999999,
-      "cache_write": 1.0,
-      "out": 2.7
-    },
     "Step-5-Preview": {
       "in": 1.0,
       "cached": 0.09999999999999999,
@@ -3237,12 +3207,6 @@
       "cached": 0.16999999999999998,
       "cache_write": 1.0,
       "out": 4.05
-    },
-    "accounts/fireworks/models/inkling-2-mini": {
-      "in": 0.15,
-      "cached": 0.015,
-      "cache_write": 0.15,
-      "out": 0.5
     },
     "accounts/fireworks/models/inkling-2-small": {
       "in": 0.3,
@@ -4511,10 +4475,10 @@
       "out": 22.5
     },
     "accounts/fireworks/routers/kimi-k3-spot": {
-      "in": 1.5,
-      "cached": 0.15,
-      "cache_write": 1.5,
-      "out": 7.5
+      "in": 2.0999999999999996,
+      "cached": 0.21,
+      "cache_write": 2.0999999999999996,
+      "out": 10.5
     },
     "accounts/fireworks/routers/kimi-k3-us": {
       "in": 4.5,
@@ -4630,12 +4594,6 @@
       "cache_write": 1.0,
       "out": 2.5
     },
-    "aiand/deepseek-ai/deepseek-v4-pro-0813": {
-      "in": 1.0,
-      "cached": 0.25,
-      "cache_write": 1.0,
-      "out": 2.5
-    },
     "aiand/deepseek-ai/deepseek-v4.1-flash": {
       "in": 0.3,
       "cached": 0.02,
@@ -4671,12 +4629,6 @@
       "cached": 0.5,
       "cache_write": 3.0,
       "out": 12.5
-    },
-    "aiand/moonshotai/kimi-k3.1-pro": {
-      "in": 2.0,
-      "cached": 0.19999999999999998,
-      "cache_write": 2.0,
-      "out": 10.0
     },
     "aiand/motif-technologies/motif-3": {
       "in": 0.5,
@@ -5257,7 +5209,7 @@
     "amazon.nova-2-lite-v1:0": {
       "in": 0.3,
       "cached": 0.075,
-      "cache_write": 0.0,
+      "cache_write": 0.3,
       "out": 2.5
     },
     "amazon.nova-2-multimodal-embeddings-v1:0": {
@@ -5269,7 +5221,7 @@
     "amazon.nova-2-pro-preview-20251202-v1:0": {
       "in": 1.25,
       "cached": 0.3125,
-      "cache_write": 0.0,
+      "cache_write": 1.25,
       "out": 10.0
     },
     "amazon.nova-2-sonic-v1:0": {
@@ -5281,25 +5233,25 @@
     "amazon.nova-lite-v1:0": {
       "in": 0.06,
       "cached": 0.015,
-      "cache_write": 0.0,
+      "cache_write": 0.06,
       "out": 0.24
     },
     "amazon.nova-micro-v1:0": {
       "in": 0.035,
       "cached": 0.00875,
-      "cache_write": 0.0,
+      "cache_write": 0.035,
       "out": 0.14
     },
     "amazon.nova-premier-v1:0": {
       "in": 2.5,
       "cached": 0.625,
-      "cache_write": 0.0,
+      "cache_write": 2.5,
       "out": 12.5
     },
     "amazon.nova-pro-v1:0": {
       "in": 0.7999999999999999,
       "cached": 0.19999999999999998,
-      "cache_write": 0.0,
+      "cache_write": 0.7999999999999999,
       "out": 3.1999999999999997
     },
     "amazon.rerank-v1:0": {
@@ -5695,7 +5647,7 @@
     "anthropic/claude-fable-5-2": {
       "in": 8.0,
       "cached": 0.19999999999999998,
-      "cache_write": 10.0,
+      "cache_write": 8.0,
       "out": 40.0
     },
     "anthropic/claude-fable-5.2": {
@@ -5785,7 +5737,7 @@
     "anthropic/claude-opus-5-5": {
       "in": 4.0,
       "cached": 0.19999999999999998,
-      "cache_write": 5.0,
+      "cache_write": 4.0,
       "out": 20.0
     },
     "anthropic/claude-opus-5.5": {
@@ -5833,7 +5785,7 @@
     "anthropic/claude-sonnet-5-5": {
       "in": 2.0,
       "cached": 0.09999999999999999,
-      "cache_write": 2.5,
+      "cache_write": 2.0,
       "out": 10.0
     },
     "anyscale/HuggingFaceH4/zephyr-7b-beta": {
@@ -5911,7 +5863,7 @@
     "ap-east-2/global.amazon.nova-2-lite-v1:0": {
       "in": 0.36,
       "cached": 0.18,
-      "cache_write": 0.0,
+      "cache_write": 0.36,
       "out": 3.01
     },
     "ap-northeast-1/amazon.nova-2-5-sonic": {
@@ -5935,19 +5887,19 @@
     "ap-northeast-1/amazon.nova-lite-v1:0": {
       "in": 0.072,
       "cached": 0.018,
-      "cache_write": 0.0,
+      "cache_write": 0.072,
       "out": 0.288
     },
     "ap-northeast-1/amazon.nova-micro-v1:0": {
       "in": 0.041999999999999996,
       "cached": 0.010499999999999999,
-      "cache_write": 0.0,
+      "cache_write": 0.041999999999999996,
       "out": 0.16799999999999998
     },
     "ap-northeast-1/amazon.nova-pro-v1:0": {
       "in": 0.96,
       "cached": 0.24,
-      "cache_write": 0.0,
+      "cache_write": 0.96,
       "out": 3.84
     },
     "ap-northeast-1/anthropic.claude-instant-v1": {
@@ -5971,13 +5923,13 @@
     "ap-northeast-1/apac.amazon.nova-lite-v1:0": {
       "in": 0.072,
       "cached": 0.018,
-      "cache_write": 0.0,
+      "cache_write": 0.072,
       "out": 0.288
     },
     "ap-northeast-1/apac.amazon.nova-pro-v1:0": {
       "in": 0.96,
       "cached": 0.24,
-      "cache_write": 0.0,
+      "cache_write": 0.96,
       "out": 3.84
     },
     "ap-northeast-1/deepseek.v3-v1:0": {
@@ -6001,7 +5953,7 @@
     "ap-northeast-1/global.amazon.nova-2-lite-v1:0": {
       "in": 0.36,
       "cached": 0.18,
-      "cache_write": 0.0,
+      "cache_write": 0.36,
       "out": 3.01
     },
     "ap-northeast-1/google.gemma-3-12b-it": {
@@ -6265,67 +6217,67 @@
     "ap-northeast-2/amazon.nova-lite-v1:0": {
       "in": 0.071,
       "cached": 0.01775,
-      "cache_write": 0.0,
+      "cache_write": 0.071,
       "out": 0.284
     },
     "ap-northeast-2/amazon.nova-micro-v1:0": {
       "in": 0.041,
       "cached": 0.01025,
-      "cache_write": 0.0,
+      "cache_write": 0.041,
       "out": 0.164
     },
     "ap-northeast-2/amazon.nova-pro-v1:0": {
       "in": 0.95,
       "cached": 0.2375,
-      "cache_write": 0.0,
+      "cache_write": 0.95,
       "out": 3.8
     },
     "ap-northeast-2/apac.amazon.nova-lite-v1:0": {
       "in": 0.071,
       "cached": 0.01775,
-      "cache_write": 0.0,
+      "cache_write": 0.071,
       "out": 0.284
     },
     "ap-northeast-2/apac.amazon.nova-pro-v1:0": {
       "in": 0.95,
       "cached": 0.2375,
-      "cache_write": 0.0,
+      "cache_write": 0.95,
       "out": 3.8
     },
     "ap-northeast-2/global.amazon.nova-2-lite-v1:0": {
       "in": 0.36,
       "cached": 0.18,
-      "cache_write": 0.0,
+      "cache_write": 0.36,
       "out": 2.96
     },
     "ap-south-1/amazon.nova-lite-v1:0": {
       "in": 0.071,
       "cached": 0.01775,
-      "cache_write": 0.0,
+      "cache_write": 0.071,
       "out": 0.284
     },
     "ap-south-1/amazon.nova-micro-v1:0": {
       "in": 0.041,
       "cached": 0.01025,
-      "cache_write": 0.0,
+      "cache_write": 0.041,
       "out": 0.164
     },
     "ap-south-1/amazon.nova-pro-v1:0": {
       "in": 0.94,
       "cached": 0.235,
-      "cache_write": 0.0,
+      "cache_write": 0.94,
       "out": 3.76
     },
     "ap-south-1/apac.amazon.nova-lite-v1:0": {
       "in": 0.071,
       "cached": 0.01775,
-      "cache_write": 0.0,
+      "cache_write": 0.071,
       "out": 0.284
     },
     "ap-south-1/apac.amazon.nova-pro-v1:0": {
       "in": 0.94,
       "cached": 0.235,
-      "cache_write": 0.0,
+      "cache_write": 0.94,
       "out": 3.76
     },
     "ap-south-1/deepseek.v3-v1:0": {
@@ -6349,7 +6301,7 @@
     "ap-south-1/global.amazon.nova-2-lite-v1:0": {
       "in": 0.35,
       "cached": 0.175,
-      "cache_write": 0.0,
+      "cache_write": 0.35,
       "out": 2.95
     },
     "ap-south-1/google.gemma-3-12b-it": {
@@ -6643,55 +6595,55 @@
     "ap-southeast-1/amazon.nova-lite-v1:0": {
       "in": 0.081,
       "cached": 0.02025,
-      "cache_write": 0.0,
+      "cache_write": 0.081,
       "out": 0.324
     },
     "ap-southeast-1/amazon.nova-micro-v1:0": {
       "in": 0.047,
       "cached": 0.01175,
-      "cache_write": 0.0,
+      "cache_write": 0.047,
       "out": 0.188
     },
     "ap-southeast-1/amazon.nova-pro-v1:0": {
       "in": 1.08,
       "cached": 0.27,
-      "cache_write": 0.0,
+      "cache_write": 1.08,
       "out": 4.32
     },
     "ap-southeast-1/apac.amazon.nova-lite-v1:0": {
       "in": 0.081,
       "cached": 0.02025,
-      "cache_write": 0.0,
+      "cache_write": 0.081,
       "out": 0.324
     },
     "ap-southeast-1/apac.amazon.nova-pro-v1:0": {
       "in": 1.08,
       "cached": 0.27,
-      "cache_write": 0.0,
+      "cache_write": 1.08,
       "out": 4.32
     },
     "ap-southeast-1/global.amazon.nova-2-lite-v1:0": {
       "in": 0.41,
       "cached": 0.205,
-      "cache_write": 0.0,
+      "cache_write": 0.41,
       "out": 3.39
     },
     "ap-southeast-2/amazon.nova-lite-v1:0": {
       "in": 0.063,
       "cached": 0.01575,
-      "cache_write": 0.0,
+      "cache_write": 0.063,
       "out": 0.252
     },
     "ap-southeast-2/amazon.nova-micro-v1:0": {
       "in": 0.037,
       "cached": 0.00925,
-      "cache_write": 0.0,
+      "cache_write": 0.037,
       "out": 0.148
     },
     "ap-southeast-2/amazon.nova-pro-v1:0": {
       "in": 0.84,
       "cached": 0.21,
-      "cache_write": 0.0,
+      "cache_write": 0.84,
       "out": 3.36
     },
     "ap-southeast-2/deepseek.v3.1": {
@@ -6709,7 +6661,7 @@
     "ap-southeast-2/global.amazon.nova-2-lite-v1:0": {
       "in": 0.32,
       "cached": 0.16,
-      "cache_write": 0.0,
+      "cache_write": 0.32,
       "out": 2.63
     },
     "ap-southeast-2/google.gemma-3-12b-it": {
@@ -6967,7 +6919,7 @@
     "ap-southeast-3/global.amazon.nova-2-lite-v1:0": {
       "in": 0.32,
       "cached": 0.16,
-      "cache_write": 0.0,
+      "cache_write": 0.32,
       "out": 2.64
     },
     "ap-southeast-3/google.gemma-3-12b-it": {
@@ -7225,25 +7177,25 @@
     "ap-southeast-4/global.amazon.nova-2-lite-v1:0": {
       "in": 0.33,
       "cached": 0.165,
-      "cache_write": 0.0,
+      "cache_write": 0.33,
       "out": 2.71
     },
     "ap-southeast-5/amazon.nova-lite-v1:0": {
       "in": 0.072,
       "cached": 0.018,
-      "cache_write": 0.0,
+      "cache_write": 0.072,
       "out": 0.288
     },
     "ap-southeast-5/global.amazon.nova-2-lite-v1:0": {
       "in": 0.41,
       "cached": 0.205,
-      "cache_write": 0.0,
+      "cache_write": 0.41,
       "out": 3.39
     },
     "ap-southeast-6/global.amazon.nova-2-lite-v1:0": {
       "in": 0.32,
       "cached": 0.16,
-      "cache_write": 0.0,
+      "cache_write": 0.32,
       "out": 2.63
     },
     "ap-southeast-7/amazon.nova-lite-v1:0": {
@@ -7255,37 +7207,37 @@
     "ap-southeast-7/global.amazon.nova-2-lite-v1:0": {
       "in": 0.41,
       "cached": 0.205,
-      "cache_write": 0.0,
+      "cache_write": 0.41,
       "out": 3.39
     },
     "apac.amazon.nova-2-lite-v1:0": {
       "in": 0.396,
       "cached": 0.099,
-      "cache_write": 0.0,
+      "cache_write": 0.396,
       "out": 3.311
     },
     "apac.amazon.nova-2-pro-preview-20251202-v1:0": {
       "in": 1.375,
       "cached": 0.34375,
-      "cache_write": 0.0,
+      "cache_write": 1.375,
       "out": 11.0
     },
     "apac.amazon.nova-lite-v1:0": {
       "in": 0.063,
       "cached": 0.01575,
-      "cache_write": 0.0,
+      "cache_write": 0.063,
       "out": 0.252
     },
     "apac.amazon.nova-micro-v1:0": {
       "in": 0.037,
       "cached": 0.00925,
-      "cache_write": 0.0,
+      "cache_write": 0.037,
       "out": 0.148
     },
     "apac.amazon.nova-pro-v1:0": {
       "in": 0.84,
       "cached": 0.21,
-      "cache_write": 0.0,
+      "cache_write": 0.84,
       "out": 3.36
     },
     "apac.anthropic.claude-fable-5": {
@@ -7359,12 +7311,6 @@
       "cached": 0.11,
       "cache_write": 2.75,
       "out": 11.0
-    },
-    "apac/Microsoft-Decision-1.1": {
-      "in": 0.049999999999999996,
-      "cached": 0.024999999999999998,
-      "cache_write": 0.049999999999999996,
-      "out": 0.0
     },
     "apac/gpt-6.1-sol": {
       "in": 2.4,
@@ -8507,10 +8453,10 @@
       "out": 10.0
     },
     "azure/gpt-astra-latest": {
-      "in": 8.0,
-      "cached": 0.39999999999999997,
-      "cache_write": 10.0,
-      "out": 40.0
+      "in": 10.0,
+      "cached": 1.0,
+      "cache_write": 12.5,
+      "out": 50.0
     },
     "azure/gpt-audio": {
       "in": 2.5,
@@ -9562,12 +9508,6 @@
       "cache_write": 0.19999999999999998,
       "out": 1.2
     },
-    "azure_ai/MAI-Code-2-Flash": {
-      "in": 0.049999999999999996,
-      "cached": 0.005,
-      "cache_write": 0.049999999999999996,
-      "out": 0.25
-    },
     "azure_ai/MAI-Cyber-1-Flash": {
       "in": 0.6,
       "cached": 0.06,
@@ -9605,18 +9545,6 @@
       "out": 0.0
     },
     "azure_ai/MAI-Image-2.6-Flash": {
-      "in": 1.75,
-      "cached": 0.875,
-      "cache_write": 1.75,
-      "out": 0.0
-    },
-    "azure_ai/MAI-Image-2.7": {
-      "in": 5.0,
-      "cached": 2.5,
-      "cache_write": 5.0,
-      "out": 0.0
-    },
-    "azure_ai/MAI-Image-2.7-Flash": {
       "in": 1.75,
       "cached": 0.875,
       "cache_write": 1.75,
@@ -9669,12 +9597,6 @@
       "cached": 0.0625,
       "cache_write": 0.125,
       "out": 0.5
-    },
-    "azure_ai/apac/Microsoft-Decision-1.1": {
-      "in": 0.049999999999999996,
-      "cached": 0.024999999999999998,
-      "cache_write": 0.049999999999999996,
-      "out": 0.0
     },
     "azure_ai/claude-fable-5": {
       "in": 10.0,
@@ -9928,24 +9850,6 @@
       "cache_write": 0.12,
       "out": 0.0
     },
-    "azure_ai/eu/Microsoft-Decision-1.1": {
-      "in": 0.049999999999999996,
-      "cached": 0.024999999999999998,
-      "cache_write": 0.049999999999999996,
-      "out": 0.0
-    },
-    "azure_ai/eu/grok-4-1-fast-non-reasoning": {
-      "in": 0.22,
-      "cached": 0.11,
-      "cache_write": 0.22,
-      "out": 0.55
-    },
-    "azure_ai/eu/grok-4-1-fast-reasoning": {
-      "in": 0.22,
-      "cached": 0.11,
-      "cache_write": 0.22,
-      "out": 0.55
-    },
     "azure_ai/glm-flash-latest": {
       "in": 0.188,
       "cached": 0.038000000000000006,
@@ -10090,23 +9994,11 @@
       "cache_write": 1.25,
       "out": 5.0
     },
-    "azure_ai/gpt-6.2-astra": {
-      "in": 8.0,
-      "cached": 0.39999999999999997,
-      "cache_write": 10.0,
-      "out": 40.0
-    },
-    "azure_ai/gpt-6.2-sol": {
-      "in": 2.0,
-      "cached": 0.09999999999999999,
-      "cache_write": 2.5,
-      "out": 10.0
-    },
     "azure_ai/gpt-astra-latest": {
-      "in": 8.0,
-      "cached": 0.39999999999999997,
-      "cache_write": 10.0,
-      "out": 40.0
+      "in": 10.0,
+      "cached": 1.0,
+      "cache_write": 12.5,
+      "out": 50.0
     },
     "azure_ai/gpt-chat-latest": {
       "in": 5.0,
@@ -10115,18 +10007,6 @@
       "out": 30.0
     },
     "azure_ai/gpt-image-2": {
-      "in": 5.0,
-      "cached": 1.25,
-      "cache_write": 5.0,
-      "out": 0.0
-    },
-    "azure_ai/gpt-image-2.5-flare": {
-      "in": 5.0,
-      "cached": 1.25,
-      "cache_write": 5.0,
-      "out": 0.0
-    },
-    "azure_ai/gpt-image-2.5-sunburst": {
       "in": 5.0,
       "cached": 1.25,
       "cache_write": 5.0,
@@ -10308,7 +10188,7 @@
     },
     "azure_ai/mistral-large-4-latest": {
       "in": 0.7,
-      "cached": 0.07,
+      "cached": 0.35,
       "cache_write": 0.7,
       "out": 2.0999999999999996
     },
@@ -10353,24 +10233,6 @@
       "cached": 0.07,
       "cache_write": 0.14,
       "out": 0.0
-    },
-    "azure_ai/us/Microsoft-Decision-1.1": {
-      "in": 0.046,
-      "cached": 0.023,
-      "cache_write": 0.046,
-      "out": 0.0
-    },
-    "azure_ai/us/grok-4-1-fast-non-reasoning": {
-      "in": 0.22,
-      "cached": 0.11,
-      "cache_write": 0.22,
-      "out": 0.55
-    },
-    "azure_ai/us/grok-4-1-fast-reasoning": {
-      "in": 0.22,
-      "cached": 0.11,
-      "cache_write": 0.22,
-      "out": 0.55
     },
     "baai/bge-m3": {
       "in": 0.01,
@@ -10584,7 +10446,7 @@
     },
     "baseten/glm-latest": {
       "in": 1.4,
-      "cached": 0.18,
+      "cached": 0.14,
       "cache_write": 1.4,
       "out": 4.4
     },
@@ -10732,12 +10594,6 @@
       "cache_write": 0.15,
       "out": 0.5
     },
-    "baseten/zai-org/GLM-5.4": {
-      "in": 1.4,
-      "cached": 0.18,
-      "cache_write": 1.4,
-      "out": 4.4
-    },
     "beam": {
       "in": 0.25,
       "cached": 0.049999999999999996,
@@ -10753,7 +10609,7 @@
     "bedrock/ap-east-2/global.amazon.nova-2-lite-v1:0": {
       "in": 0.36,
       "cached": 0.18,
-      "cache_write": 0.0,
+      "cache_write": 0.36,
       "out": 3.01
     },
     "bedrock/ap-northeast-1/amazon.nova-2-5-sonic": {
@@ -10777,19 +10633,19 @@
     "bedrock/ap-northeast-1/amazon.nova-lite-v1:0": {
       "in": 0.072,
       "cached": 0.018,
-      "cache_write": 0.0,
+      "cache_write": 0.072,
       "out": 0.288
     },
     "bedrock/ap-northeast-1/amazon.nova-micro-v1:0": {
       "in": 0.041999999999999996,
       "cached": 0.010499999999999999,
-      "cache_write": 0.0,
+      "cache_write": 0.041999999999999996,
       "out": 0.16799999999999998
     },
     "bedrock/ap-northeast-1/amazon.nova-pro-v1:0": {
       "in": 0.96,
       "cached": 0.24,
-      "cache_write": 0.0,
+      "cache_write": 0.96,
       "out": 3.84
     },
     "bedrock/ap-northeast-1/anthropic.claude-instant-v1": {
@@ -10813,13 +10669,13 @@
     "bedrock/ap-northeast-1/apac.amazon.nova-lite-v1:0": {
       "in": 0.072,
       "cached": 0.018,
-      "cache_write": 0.0,
+      "cache_write": 0.072,
       "out": 0.288
     },
     "bedrock/ap-northeast-1/apac.amazon.nova-pro-v1:0": {
       "in": 0.96,
       "cached": 0.24,
-      "cache_write": 0.0,
+      "cache_write": 0.96,
       "out": 3.84
     },
     "bedrock/ap-northeast-1/deepseek.v3-v1:0": {
@@ -10837,7 +10693,7 @@
     "bedrock/ap-northeast-1/global.amazon.nova-2-lite-v1:0": {
       "in": 0.36,
       "cached": 0.18,
-      "cache_write": 0.0,
+      "cache_write": 0.36,
       "out": 3.01
     },
     "bedrock/ap-northeast-1/google.gemma-3-12b-it": {
@@ -11053,67 +10909,67 @@
     "bedrock/ap-northeast-2/amazon.nova-lite-v1:0": {
       "in": 0.071,
       "cached": 0.01775,
-      "cache_write": 0.0,
+      "cache_write": 0.071,
       "out": 0.284
     },
     "bedrock/ap-northeast-2/amazon.nova-micro-v1:0": {
       "in": 0.041,
       "cached": 0.01025,
-      "cache_write": 0.0,
+      "cache_write": 0.041,
       "out": 0.164
     },
     "bedrock/ap-northeast-2/amazon.nova-pro-v1:0": {
       "in": 0.95,
       "cached": 0.2375,
-      "cache_write": 0.0,
+      "cache_write": 0.95,
       "out": 3.8
     },
     "bedrock/ap-northeast-2/apac.amazon.nova-lite-v1:0": {
       "in": 0.071,
       "cached": 0.01775,
-      "cache_write": 0.0,
+      "cache_write": 0.071,
       "out": 0.284
     },
     "bedrock/ap-northeast-2/apac.amazon.nova-pro-v1:0": {
       "in": 0.95,
       "cached": 0.2375,
-      "cache_write": 0.0,
+      "cache_write": 0.95,
       "out": 3.8
     },
     "bedrock/ap-northeast-2/global.amazon.nova-2-lite-v1:0": {
       "in": 0.36,
       "cached": 0.18,
-      "cache_write": 0.0,
+      "cache_write": 0.36,
       "out": 2.96
     },
     "bedrock/ap-south-1/amazon.nova-lite-v1:0": {
       "in": 0.071,
       "cached": 0.01775,
-      "cache_write": 0.0,
+      "cache_write": 0.071,
       "out": 0.284
     },
     "bedrock/ap-south-1/amazon.nova-micro-v1:0": {
       "in": 0.041,
       "cached": 0.01025,
-      "cache_write": 0.0,
+      "cache_write": 0.041,
       "out": 0.164
     },
     "bedrock/ap-south-1/amazon.nova-pro-v1:0": {
       "in": 0.94,
       "cached": 0.235,
-      "cache_write": 0.0,
+      "cache_write": 0.94,
       "out": 3.76
     },
     "bedrock/ap-south-1/apac.amazon.nova-lite-v1:0": {
       "in": 0.071,
       "cached": 0.01775,
-      "cache_write": 0.0,
+      "cache_write": 0.071,
       "out": 0.284
     },
     "bedrock/ap-south-1/apac.amazon.nova-pro-v1:0": {
       "in": 0.94,
       "cached": 0.235,
-      "cache_write": 0.0,
+      "cache_write": 0.94,
       "out": 3.76
     },
     "bedrock/ap-south-1/deepseek.v3-v1:0": {
@@ -11131,7 +10987,7 @@
     "bedrock/ap-south-1/global.amazon.nova-2-lite-v1:0": {
       "in": 0.35,
       "cached": 0.175,
-      "cache_write": 0.0,
+      "cache_write": 0.35,
       "out": 2.95
     },
     "bedrock/ap-south-1/google.gemma-3-12b-it": {
@@ -11377,55 +11233,55 @@
     "bedrock/ap-southeast-1/amazon.nova-lite-v1:0": {
       "in": 0.081,
       "cached": 0.02025,
-      "cache_write": 0.0,
+      "cache_write": 0.081,
       "out": 0.324
     },
     "bedrock/ap-southeast-1/amazon.nova-micro-v1:0": {
       "in": 0.047,
       "cached": 0.01175,
-      "cache_write": 0.0,
+      "cache_write": 0.047,
       "out": 0.188
     },
     "bedrock/ap-southeast-1/amazon.nova-pro-v1:0": {
       "in": 1.08,
       "cached": 0.27,
-      "cache_write": 0.0,
+      "cache_write": 1.08,
       "out": 4.32
     },
     "bedrock/ap-southeast-1/apac.amazon.nova-lite-v1:0": {
       "in": 0.081,
       "cached": 0.02025,
-      "cache_write": 0.0,
+      "cache_write": 0.081,
       "out": 0.324
     },
     "bedrock/ap-southeast-1/apac.amazon.nova-pro-v1:0": {
       "in": 1.08,
       "cached": 0.27,
-      "cache_write": 0.0,
+      "cache_write": 1.08,
       "out": 4.32
     },
     "bedrock/ap-southeast-1/global.amazon.nova-2-lite-v1:0": {
       "in": 0.41,
       "cached": 0.205,
-      "cache_write": 0.0,
+      "cache_write": 0.41,
       "out": 3.39
     },
     "bedrock/ap-southeast-2/amazon.nova-lite-v1:0": {
       "in": 0.063,
       "cached": 0.01575,
-      "cache_write": 0.0,
+      "cache_write": 0.063,
       "out": 0.252
     },
     "bedrock/ap-southeast-2/amazon.nova-micro-v1:0": {
       "in": 0.037,
       "cached": 0.00925,
-      "cache_write": 0.0,
+      "cache_write": 0.037,
       "out": 0.148
     },
     "bedrock/ap-southeast-2/amazon.nova-pro-v1:0": {
       "in": 0.84,
       "cached": 0.21,
-      "cache_write": 0.0,
+      "cache_write": 0.84,
       "out": 3.36
     },
     "bedrock/ap-southeast-2/deepseek.v3.2": {
@@ -11437,7 +11293,7 @@
     "bedrock/ap-southeast-2/global.amazon.nova-2-lite-v1:0": {
       "in": 0.32,
       "cached": 0.16,
-      "cache_write": 0.0,
+      "cache_write": 0.32,
       "out": 2.63
     },
     "bedrock/ap-southeast-2/minimax.minimax-m2.1": {
@@ -11551,7 +11407,7 @@
     "bedrock/ap-southeast-3/global.amazon.nova-2-lite-v1:0": {
       "in": 0.32,
       "cached": 0.16,
-      "cache_write": 0.0,
+      "cache_write": 0.32,
       "out": 2.64
     },
     "bedrock/ap-southeast-3/minimax.minimax-m2.1": {
@@ -11665,25 +11521,25 @@
     "bedrock/ap-southeast-4/global.amazon.nova-2-lite-v1:0": {
       "in": 0.33,
       "cached": 0.165,
-      "cache_write": 0.0,
+      "cache_write": 0.33,
       "out": 2.71
     },
     "bedrock/ap-southeast-5/amazon.nova-lite-v1:0": {
       "in": 0.072,
       "cached": 0.018,
-      "cache_write": 0.0,
+      "cache_write": 0.072,
       "out": 0.288
     },
     "bedrock/ap-southeast-5/global.amazon.nova-2-lite-v1:0": {
       "in": 0.41,
       "cached": 0.205,
-      "cache_write": 0.0,
+      "cache_write": 0.41,
       "out": 3.39
     },
     "bedrock/ap-southeast-6/global.amazon.nova-2-lite-v1:0": {
       "in": 0.32,
       "cached": 0.16,
-      "cache_write": 0.0,
+      "cache_write": 0.32,
       "out": 2.63
     },
     "bedrock/ap-southeast-7/amazon.nova-lite-v1:0": {
@@ -11695,7 +11551,7 @@
     "bedrock/ap-southeast-7/global.amazon.nova-2-lite-v1:0": {
       "in": 0.41,
       "cached": 0.205,
-      "cache_write": 0.0,
+      "cache_write": 0.41,
       "out": 3.39
     },
     "bedrock/ca-central-1/amazon.nova-2-lite-v1:0": {
@@ -11713,7 +11569,7 @@
     "bedrock/ca-central-1/global.amazon.nova-2-lite-v1:0": {
       "in": 0.32,
       "cached": 0.16,
-      "cache_write": 0.0,
+      "cache_write": 0.32,
       "out": 2.67
     },
     "bedrock/ca-central-1/meta.llama3-70b-instruct-v1:0": {
@@ -11755,7 +11611,7 @@
     "bedrock/ca-west-1/global.amazon.nova-2-lite-v1:0": {
       "in": 0.33999999999999997,
       "cached": 0.16999999999999998,
-      "cache_write": 0.0,
+      "cache_write": 0.33999999999999997,
       "out": 2.81
     },
     "bedrock/claude-fable-latest": {
@@ -11881,19 +11737,19 @@
     "bedrock/eu-central-1/amazon.nova-lite-v1:0": {
       "in": 0.078,
       "cached": 0.0195,
-      "cache_write": 0.0,
+      "cache_write": 0.078,
       "out": 0.312
     },
     "bedrock/eu-central-1/amazon.nova-micro-v1:0": {
       "in": 0.046,
       "cached": 0.0115,
-      "cache_write": 0.0,
+      "cache_write": 0.046,
       "out": 0.184
     },
     "bedrock/eu-central-1/amazon.nova-pro-v1:0": {
       "in": 1.0499999999999998,
       "cached": 0.26249999999999996,
-      "cache_write": 0.0,
+      "cache_write": 1.0499999999999998,
       "out": 4.199999999999999
     },
     "bedrock/eu-central-1/anthropic.claude-instant-v1": {
@@ -11923,7 +11779,7 @@
     "bedrock/eu-central-1/global.amazon.nova-2-lite-v1:0": {
       "in": 0.39,
       "cached": 0.195,
-      "cache_write": 0.0,
+      "cache_write": 0.39,
       "out": 3.27
     },
     "bedrock/eu-central-1/meta.llama3-2-1b-instruct-v1:0": {
@@ -12043,19 +11899,19 @@
     "bedrock/eu-north-1/amazon.nova-lite-v1:0": {
       "in": 0.065,
       "cached": 0.01625,
-      "cache_write": 0.0,
+      "cache_write": 0.065,
       "out": 0.26
     },
     "bedrock/eu-north-1/amazon.nova-micro-v1:0": {
       "in": 0.038000000000000006,
       "cached": 0.009500000000000001,
-      "cache_write": 0.0,
+      "cache_write": 0.038000000000000006,
       "out": 0.15200000000000002
     },
     "bedrock/eu-north-1/amazon.nova-pro-v1:0": {
       "in": 0.87,
       "cached": 0.2175,
-      "cache_write": 0.0,
+      "cache_write": 0.87,
       "out": 3.48
     },
     "bedrock/eu-north-1/deepseek.v3.2": {
@@ -12073,25 +11929,25 @@
     "bedrock/eu-north-1/eu.amazon.nova-lite-v1:0": {
       "in": 0.065,
       "cached": 0.01625,
-      "cache_write": 0.0,
+      "cache_write": 0.065,
       "out": 0.26
     },
     "bedrock/eu-north-1/eu.amazon.nova-micro-v1:0": {
       "in": 0.038000000000000006,
       "cached": 0.009500000000000001,
-      "cache_write": 0.0,
+      "cache_write": 0.038000000000000006,
       "out": 0.15200000000000002
     },
     "bedrock/eu-north-1/eu.amazon.nova-pro-v1:0": {
       "in": 0.87,
       "cached": 0.2175,
-      "cache_write": 0.0,
+      "cache_write": 0.87,
       "out": 3.48
     },
     "bedrock/eu-north-1/global.amazon.nova-2-lite-v1:0": {
       "in": 0.33,
       "cached": 0.165,
-      "cache_write": 0.0,
+      "cache_write": 0.33,
       "out": 2.7199999999999998
     },
     "bedrock/eu-north-1/minimax.minimax-m2.1": {
@@ -12163,19 +12019,19 @@
     "bedrock/eu-south-1/amazon.nova-lite-v1:0": {
       "in": 0.096,
       "cached": 0.024,
-      "cache_write": 0.0,
+      "cache_write": 0.096,
       "out": 0.384
     },
     "bedrock/eu-south-1/amazon.nova-micro-v1:0": {
       "in": 0.056,
       "cached": 0.014,
-      "cache_write": 0.0,
+      "cache_write": 0.056,
       "out": 0.224
     },
     "bedrock/eu-south-1/amazon.nova-pro-v1:0": {
       "in": 1.28,
       "cached": 0.32,
-      "cache_write": 0.0,
+      "cache_write": 1.28,
       "out": 5.21
     },
     "bedrock/eu-south-1/deepseek.v3.2": {
@@ -12193,25 +12049,25 @@
     "bedrock/eu-south-1/eu.amazon.nova-lite-v1:0": {
       "in": 0.096,
       "cached": 0.024,
-      "cache_write": 0.0,
+      "cache_write": 0.096,
       "out": 0.384
     },
     "bedrock/eu-south-1/eu.amazon.nova-micro-v1:0": {
       "in": 0.056,
       "cached": 0.014,
-      "cache_write": 0.0,
+      "cache_write": 0.056,
       "out": 0.224
     },
     "bedrock/eu-south-1/eu.amazon.nova-pro-v1:0": {
       "in": 1.28,
       "cached": 0.32,
-      "cache_write": 0.0,
+      "cache_write": 1.28,
       "out": 5.21
     },
     "bedrock/eu-south-1/global.amazon.nova-2-lite-v1:0": {
       "in": 0.48100000000000004,
       "cached": 0.24050000000000002,
-      "cache_write": 0.0,
+      "cache_write": 0.48100000000000004,
       "out": 4.1
     },
     "bedrock/eu-south-1/google.gemma-3-12b-it": {
@@ -12403,19 +12259,19 @@
     "bedrock/eu-south-2/amazon.nova-lite-v1:0": {
       "in": 0.06599999999999999,
       "cached": 0.016499999999999997,
-      "cache_write": 0.0,
+      "cache_write": 0.06599999999999999,
       "out": 0.26399999999999996
     },
     "bedrock/eu-south-2/amazon.nova-micro-v1:0": {
       "in": 0.039,
       "cached": 0.00975,
-      "cache_write": 0.0,
+      "cache_write": 0.039,
       "out": 0.156
     },
     "bedrock/eu-south-2/amazon.nova-pro-v1:0": {
       "in": 0.88,
       "cached": 0.22,
-      "cache_write": 0.0,
+      "cache_write": 0.88,
       "out": 3.52
     },
     "bedrock/eu-south-2/eu.amazon.nova-2-lite-v1:0": {
@@ -12427,25 +12283,25 @@
     "bedrock/eu-south-2/eu.amazon.nova-lite-v1:0": {
       "in": 0.06599999999999999,
       "cached": 0.016499999999999997,
-      "cache_write": 0.0,
+      "cache_write": 0.06599999999999999,
       "out": 0.26399999999999996
     },
     "bedrock/eu-south-2/eu.amazon.nova-micro-v1:0": {
       "in": 0.039,
       "cached": 0.00975,
-      "cache_write": 0.0,
+      "cache_write": 0.039,
       "out": 0.156
     },
     "bedrock/eu-south-2/eu.amazon.nova-pro-v1:0": {
       "in": 0.88,
       "cached": 0.22,
-      "cache_write": 0.0,
+      "cache_write": 0.88,
       "out": 3.52
     },
     "bedrock/eu-south-2/global.amazon.nova-2-lite-v1:0": {
       "in": 0.33,
       "cached": 0.165,
-      "cache_write": 0.0,
+      "cache_write": 0.33,
       "out": 2.75
     },
     "bedrock/eu-west-1/amazon.nova-2-lite-v1:0": {
@@ -12457,19 +12313,19 @@
     "bedrock/eu-west-1/amazon.nova-lite-v1:0": {
       "in": 0.06899999999999999,
       "cached": 0.017249999999999998,
-      "cache_write": 0.0,
+      "cache_write": 0.06899999999999999,
       "out": 0.27599999999999997
     },
     "bedrock/eu-west-1/amazon.nova-micro-v1:0": {
       "in": 0.04,
       "cached": 0.01,
-      "cache_write": 0.0,
+      "cache_write": 0.04,
       "out": 0.16
     },
     "bedrock/eu-west-1/amazon.nova-pro-v1:0": {
       "in": 0.9199999999999999,
       "cached": 0.22999999999999998,
-      "cache_write": 0.0,
+      "cache_write": 0.9199999999999999,
       "out": 3.6799999999999997
     },
     "bedrock/eu-west-1/deepseek.v3.2": {
@@ -12487,19 +12343,19 @@
     "bedrock/eu-west-1/eu.amazon.nova-lite-v1:0": {
       "in": 0.06899999999999999,
       "cached": 0.017249999999999998,
-      "cache_write": 0.0,
+      "cache_write": 0.06899999999999999,
       "out": 0.27599999999999997
     },
     "bedrock/eu-west-1/eu.amazon.nova-micro-v1:0": {
       "in": 0.04,
       "cached": 0.01,
-      "cache_write": 0.0,
+      "cache_write": 0.04,
       "out": 0.16
     },
     "bedrock/eu-west-1/eu.amazon.nova-pro-v1:0": {
       "in": 0.9199999999999999,
       "cached": 0.22999999999999998,
-      "cache_write": 0.0,
+      "cache_write": 0.9199999999999999,
       "out": 3.6799999999999997
     },
     "bedrock/eu-west-1/eu.meta.llama3-2-1b-instruct-v1:0": {
@@ -12517,7 +12373,7 @@
     "bedrock/eu-west-1/global.amazon.nova-2-lite-v1:0": {
       "in": 0.33999999999999997,
       "cached": 0.16999999999999998,
-      "cache_write": 0.0,
+      "cache_write": 0.33999999999999997,
       "out": 2.87
     },
     "bedrock/eu-west-1/google.gemma-3-12b-it": {
@@ -12745,19 +12601,19 @@
     "bedrock/eu-west-2/amazon.nova-lite-v1:0": {
       "in": 0.08399999999999999,
       "cached": 0.041999999999999996,
-      "cache_write": 0.0,
+      "cache_write": 0.08399999999999999,
       "out": 0.33599999999999997
     },
     "bedrock/eu-west-2/amazon.nova-micro-v1:0": {
       "in": 0.049,
       "cached": 0.0245,
-      "cache_write": 0.0,
+      "cache_write": 0.049,
       "out": 0.196
     },
     "bedrock/eu-west-2/amazon.nova-pro-v1:0": {
       "in": 1.13,
       "cached": 0.565,
-      "cache_write": 0.0,
+      "cache_write": 1.13,
       "out": 4.52
     },
     "bedrock/eu-west-2/deepseek.v3-v1:0": {
@@ -12775,7 +12631,7 @@
     "bedrock/eu-west-2/global.amazon.nova-2-lite-v1:0": {
       "in": 0.42,
       "cached": 0.21,
-      "cache_write": 0.0,
+      "cache_write": 0.42,
       "out": 3.52
     },
     "bedrock/eu-west-2/google.gemma-3-12b-it": {
@@ -13009,19 +12865,19 @@
     "bedrock/eu-west-3/amazon.nova-lite-v1:0": {
       "in": 0.088,
       "cached": 0.022,
-      "cache_write": 0.0,
+      "cache_write": 0.088,
       "out": 0.352
     },
     "bedrock/eu-west-3/amazon.nova-micro-v1:0": {
       "in": 0.052000000000000005,
       "cached": 0.013000000000000001,
-      "cache_write": 0.0,
+      "cache_write": 0.052000000000000005,
       "out": 0.20800000000000002
     },
     "bedrock/eu-west-3/amazon.nova-pro-v1:0": {
       "in": 1.18,
       "cached": 0.295,
-      "cache_write": 0.0,
+      "cache_write": 1.18,
       "out": 4.72
     },
     "bedrock/eu-west-3/eu.amazon.nova-2-lite-v1:0": {
@@ -13033,19 +12889,19 @@
     "bedrock/eu-west-3/eu.amazon.nova-lite-v1:0": {
       "in": 0.088,
       "cached": 0.022,
-      "cache_write": 0.0,
+      "cache_write": 0.088,
       "out": 0.352
     },
     "bedrock/eu-west-3/eu.amazon.nova-micro-v1:0": {
       "in": 0.052000000000000005,
       "cached": 0.013000000000000001,
-      "cache_write": 0.0,
+      "cache_write": 0.052000000000000005,
       "out": 0.20800000000000002
     },
     "bedrock/eu-west-3/eu.amazon.nova-pro-v1:0": {
       "in": 1.18,
       "cached": 0.295,
-      "cache_write": 0.0,
+      "cache_write": 1.18,
       "out": 4.72
     },
     "bedrock/eu-west-3/eu.meta.llama3-2-3b-instruct-v1:0": {
@@ -13057,7 +12913,7 @@
     "bedrock/eu-west-3/global.amazon.nova-2-lite-v1:0": {
       "in": 0.44,
       "cached": 0.22,
-      "cache_write": 0.0,
+      "cache_write": 0.44,
       "out": 3.69
     },
     "bedrock/eu-west-3/meta.llama3-2-1b-instruct-v1:0": {
@@ -13097,10 +12953,10 @@
       "out": 5.28
     },
     "bedrock/gpt-astra-latest": {
-      "in": 8.0,
-      "cached": 0.39999999999999997,
-      "cache_write": 10.0,
-      "out": 40.0
+      "in": 10.0,
+      "cached": 1.0,
+      "cache_write": 12.5,
+      "out": 50.0
     },
     "bedrock/gpt-luna-latest": {
       "in": 0.09999999999999999,
@@ -13159,7 +13015,7 @@
     "bedrock/il-central-1/global.amazon.nova-2-lite-v1:0": {
       "in": 0.38,
       "cached": 0.19,
-      "cache_write": 0.0,
+      "cache_write": 0.38,
       "out": 3.13
     },
     "bedrock/invoke/anthropic.claude-3-5-sonnet-20240620-v1:0": {
@@ -13669,7 +13525,7 @@
     "bedrock/us-gov-east-1/amazon.nova-pro-v1:0": {
       "in": 0.96,
       "cached": 0.24,
-      "cache_write": 0.0,
+      "cache_write": 0.96,
       "out": 3.84
     },
     "bedrock/us-gov-east-1/amazon.titan-embed-text-v1": {
@@ -13849,19 +13705,19 @@
     "bedrock/us-gov-west-1/amazon.nova-lite-v1:0": {
       "in": 0.072,
       "cached": 0.018,
-      "cache_write": 0.0,
+      "cache_write": 0.072,
       "out": 0.288
     },
     "bedrock/us-gov-west-1/amazon.nova-micro-v1:0": {
       "in": 0.041999999999999996,
       "cached": 0.010499999999999999,
-      "cache_write": 0.0,
+      "cache_write": 0.041999999999999996,
       "out": 0.16799999999999998
     },
     "bedrock/us-gov-west-1/amazon.nova-pro-v1:0": {
       "in": 0.96,
       "cached": 0.24,
-      "cache_write": 0.0,
+      "cache_write": 0.96,
       "out": 3.84
     },
     "bedrock/us-gov-west-1/amazon.titan-embed-text-v1": {
@@ -14041,19 +13897,19 @@
     "bedrock/us-west-1/amazon.nova-lite-v1:0": {
       "in": 0.077,
       "cached": 0.0385,
-      "cache_write": 0.0,
+      "cache_write": 0.077,
       "out": 0.308
     },
     "bedrock/us-west-1/amazon.nova-pro-v1:0": {
       "in": 1.03,
       "cached": 0.515,
-      "cache_write": 0.0,
+      "cache_write": 1.03,
       "out": 4.12
     },
     "bedrock/us-west-1/global.amazon.nova-2-lite-v1:0": {
       "in": 0.39,
       "cached": 0.195,
-      "cache_write": 0.0,
+      "cache_write": 0.39,
       "out": 3.21
     },
     "bedrock/us-west-1/meta.llama3-70b-instruct-v1:0": {
@@ -14077,13 +13933,13 @@
     "bedrock/us-west-1/us.amazon.nova-lite-v1:0": {
       "in": 0.077,
       "cached": 0.0385,
-      "cache_write": 0.0,
+      "cache_write": 0.077,
       "out": 0.308
     },
     "bedrock/us-west-1/us.amazon.nova-pro-v1:0": {
       "in": 1.03,
       "cached": 0.515,
-      "cache_write": 0.0,
+      "cache_write": 1.03,
       "out": 4.12
     },
     "bedrock/us-west-2/amazon.nova-2-5-sonic": {
@@ -16145,10 +16001,10 @@
       "out": 0.08
     },
     "bedrock_mantle/gpt-astra-latest": {
-      "in": 8.8,
-      "cached": 0.44,
-      "cache_write": 11.0,
-      "out": 44.0
+      "in": 11.0,
+      "cached": 1.1,
+      "cache_write": 13.75,
+      "out": 55.0
     },
     "bedrock_mantle/gpt-luna-latest": {
       "in": 0.11,
@@ -16301,10 +16157,10 @@
       "out": 1.32
     },
     "bedrock_mantle/openai.gpt-5.6-sol": {
-      "in": 5.5,
-      "cached": 0.55,
-      "cache_write": 6.875,
-      "out": 33.0
+      "in": 4.4,
+      "cached": 0.44,
+      "cache_write": 5.5,
+      "out": 22.0
     },
     "bedrock_mantle/openai.gpt-5.6-terra": {
       "in": 2.2,
@@ -16317,12 +16173,6 @@
       "cached": 1.1,
       "cache_write": 13.75,
       "out": 55.0
-    },
-    "bedrock_mantle/openai.gpt-6-cyber": {
-      "in": 22.0,
-      "cached": 2.2,
-      "cache_write": 27.5,
-      "out": 110.0
     },
     "bedrock_mantle/openai.gpt-6-luna": {
       "in": 0.11,
@@ -16365,18 +16215,6 @@
       "cached": 0.44,
       "cache_write": 5.5,
       "out": 22.0
-    },
-    "bedrock_mantle/openai.gpt-daybreak-blue-6-luna": {
-      "in": 0.11,
-      "cached": 0.011,
-      "cache_write": 0.1375,
-      "out": 0.55
-    },
-    "bedrock_mantle/openai.gpt-daybreak-blue-6-sol": {
-      "in": 2.2,
-      "cached": 0.22,
-      "cache_write": 2.75,
-      "out": 11.0
     },
     "bedrock_mantle/openai.gpt-oss-120b": {
       "in": 0.15,
@@ -16691,10 +16529,10 @@
       "out": 0.78
     },
     "bedrock_mantle/us-gov-east-1/openai.gpt-5.4": {
-      "in": 3.375,
-      "cached": 0.3375,
-      "cache_write": 3.375,
-      "out": 20.25
+      "in": 3.3000000000000003,
+      "cached": 0.33,
+      "cache_write": 3.3000000000000003,
+      "out": 19.8
     },
     "bedrock_mantle/us-gov-east-1/openai.gpt-5.6-cyber": {
       "in": 16.875,
@@ -16703,16 +16541,16 @@
       "out": 101.25
     },
     "bedrock_mantle/us-gov-east-1/openai.gpt-5.6-luna": {
-      "in": 0.27,
-      "cached": 0.027,
-      "cache_write": 0.3375,
-      "out": 1.6199999999999999
+      "in": 0.26399999999999996,
+      "cached": 0.0264,
+      "cache_write": 0.33,
+      "out": 1.584
     },
     "bedrock_mantle/us-gov-east-1/openai.gpt-5.6-terra": {
-      "in": 2.7,
-      "cached": 0.27,
-      "cache_write": 3.375,
-      "out": 16.2
+      "in": 2.64,
+      "cached": 0.26399999999999996,
+      "cache_write": 3.3000000000000003,
+      "out": 15.840000000000002
     },
     "bedrock_mantle/us-gov-east-1/openai.gpt-oss-120b": {
       "in": 0.18,
@@ -16823,22 +16661,22 @@
       "out": 0.78
     },
     "bedrock_mantle/us-gov-west-1/openai.gpt-5.4": {
-      "in": 3.375,
-      "cached": 0.3375,
-      "cache_write": 3.375,
-      "out": 20.25
+      "in": 3.3000000000000003,
+      "cached": 0.33,
+      "cache_write": 3.3000000000000003,
+      "out": 19.8
     },
     "bedrock_mantle/us-gov-west-1/openai.gpt-5.6-luna": {
-      "in": 0.27,
-      "cached": 0.027,
-      "cache_write": 0.3375,
-      "out": 1.6199999999999999
+      "in": 0.26399999999999996,
+      "cached": 0.0264,
+      "cache_write": 0.33,
+      "out": 1.584
     },
     "bedrock_mantle/us-gov-west-1/openai.gpt-5.6-terra": {
-      "in": 2.7,
-      "cached": 0.27,
-      "cache_write": 3.375,
-      "out": 16.2
+      "in": 2.64,
+      "cached": 0.26399999999999996,
+      "cache_write": 3.3000000000000003,
+      "out": 15.840000000000002
     },
     "bedrock_mantle/us-gov-west-1/openai.gpt-oss-120b": {
       "in": 0.18,
@@ -17017,7 +16855,7 @@
     "ca-central-1/global.amazon.nova-2-lite-v1:0": {
       "in": 0.32,
       "cached": 0.16,
-      "cache_write": 0.0,
+      "cache_write": 0.32,
       "out": 2.67
     },
     "ca-central-1/meta.llama3-70b-instruct-v1:0": {
@@ -17059,7 +16897,7 @@
     "ca-west-1/global.amazon.nova-2-lite-v1:0": {
       "in": 0.33999999999999997,
       "cached": 0.16999999999999998,
-      "cache_write": 0.0,
+      "cache_write": 0.33999999999999997,
       "out": 2.81
     },
     "ca.amazon.nova-lite-v1:0": {
@@ -17777,9 +17615,9 @@
       "out": 0.0
     },
     "clef-flash": {
-      "in": 0.038000000000000006,
-      "cached": 0.019000000000000003,
-      "cache_write": 0.038000000000000006,
+      "in": 0.09,
+      "cached": 0.045,
+      "cache_write": 0.09,
       "out": 0.0
     },
     "clef-omni": {
@@ -17867,9 +17705,9 @@
       "out": 0.0
     },
     "cloudflare/@cf/cloudflare/clef-flash": {
-      "in": 0.038000000000000006,
-      "cached": 0.019000000000000003,
-      "cache_write": 0.038000000000000006,
+      "in": 0.09,
+      "cached": 0.045,
+      "cache_write": 0.09,
       "out": 0.0
     },
     "cloudflare/@cf/cloudflare/clef-omni": {
@@ -18071,9 +17909,9 @@
       "out": 0.0
     },
     "cloudflare/clef-flash": {
-      "in": 0.038000000000000006,
-      "cached": 0.019000000000000003,
-      "cache_write": 0.038000000000000006,
+      "in": 0.09,
+      "cached": 0.045,
+      "cache_write": 0.09,
       "out": 0.0
     },
     "cloudflare/clef-omni": {
@@ -19253,16 +19091,16 @@
       "out": 15.00002
     },
     "databricks-gemini-4-argon": {
-      "in": 5.00003,
-      "cached": 0.24997,
-      "cache_write": 5.00003,
-      "out": 25.00001
+      "in": 2.49998,
+      "cached": 0.12502,
+      "cache_write": 2.49998,
+      "out": 12.49997
     },
     "databricks-gemini-4-carbon": {
-      "in": 5.00003,
-      "cached": 0.24997,
-      "cache_write": 5.00003,
-      "out": 25.00001
+      "in": 2.49998,
+      "cached": 0.12502,
+      "cache_write": 2.49998,
+      "out": 12.49997
     },
     "databricks-gemini-nano-banana-2-1": {
       "in": 1.87502,
@@ -19361,10 +19199,10 @@
       "out": 1.20001
     },
     "databricks-gpt-5-6-sol": {
-      "in": 5.00003,
-      "cached": 0.5000100000000001,
-      "cache_write": 6.25002,
-      "out": 29.999969999999998
+      "in": 4.00001,
+      "cached": 0.39998,
+      "cache_write": 5.00003,
+      "out": 19.99998
     },
     "databricks-gpt-5-6-terra": {
       "in": 1.99997,
@@ -19451,16 +19289,16 @@
       "out": 0.30002
     },
     "databricks-grok-4-6": {
-      "in": 1.9999800000000003,
-      "cached": 0.50002,
-      "cache_write": 1.9999800000000003,
-      "out": 6.00001
+      "in": 2.49998,
+      "cached": 0.6250300000000001,
+      "cache_write": 2.49998,
+      "out": 7.50001
     },
     "databricks-grok-4-7": {
-      "in": 1.9999800000000003,
-      "cached": 0.50002,
-      "cache_write": 1.9999800000000003,
-      "out": 6.00001
+      "in": 2.49998,
+      "cached": 0.6250300000000001,
+      "cache_write": 2.49998,
+      "out": 7.50001
     },
     "databricks-gte-large-en": {
       "in": 0.12999,
@@ -19811,16 +19649,16 @@
       "out": 15.00002
     },
     "databricks/databricks-gemini-4-argon": {
-      "in": 5.00003,
-      "cached": 0.24997,
-      "cache_write": 5.00003,
-      "out": 25.00001
+      "in": 2.49998,
+      "cached": 0.12502,
+      "cache_write": 2.49998,
+      "out": 12.49997
     },
     "databricks/databricks-gemini-4-carbon": {
-      "in": 5.00003,
-      "cached": 0.24997,
-      "cache_write": 5.00003,
-      "out": 25.00001
+      "in": 2.49998,
+      "cached": 0.12502,
+      "cache_write": 2.49998,
+      "out": 12.49997
     },
     "databricks/databricks-gemini-nano-banana-2-1": {
       "in": 1.87502,
@@ -19919,10 +19757,10 @@
       "out": 1.20001
     },
     "databricks/databricks-gpt-5-6-sol": {
-      "in": 5.00003,
-      "cached": 0.5000100000000001,
-      "cache_write": 6.25002,
-      "out": 29.999969999999998
+      "in": 4.00001,
+      "cached": 0.39998,
+      "cache_write": 5.00003,
+      "out": 19.99998
     },
     "databricks/databricks-gpt-5-6-terra": {
       "in": 1.99997,
@@ -20009,16 +19847,16 @@
       "out": 0.30002
     },
     "databricks/databricks-grok-4-6": {
-      "in": 1.9999800000000003,
-      "cached": 0.50002,
-      "cache_write": 1.9999800000000003,
-      "out": 6.00001
+      "in": 2.49998,
+      "cached": 0.6250300000000001,
+      "cache_write": 2.49998,
+      "out": 7.50001
     },
     "databricks/databricks-grok-4-7": {
-      "in": 1.9999800000000003,
-      "cached": 0.50002,
-      "cache_write": 1.9999800000000003,
-      "out": 6.00001
+      "in": 2.49998,
+      "cached": 0.6250300000000001,
+      "cache_write": 2.49998,
+      "out": 7.50001
     },
     "databricks/databricks-gte-large-en": {
       "in": 0.12999,
@@ -20147,22 +19985,16 @@
       "out": 5.00003
     },
     "databricks/grok-latest": {
-      "in": 1.9999800000000003,
-      "cached": 0.50002,
-      "cache_write": 1.9999800000000003,
-      "out": 6.00001
+      "in": 2.49998,
+      "cached": 0.6250300000000001,
+      "cache_write": 2.49998,
+      "out": 7.50001
     },
     "databricks/kimi-latest": {
       "in": 2.99999,
       "cached": 0.30002,
       "cache_write": 2.99999,
       "out": 15.00002
-    },
-    "databricks/system.ai.amazon-ergo-1-0": {
-      "in": 0.0,
-      "cached": 0.0,
-      "cache_write": 0.0,
-      "out": 0.0
     },
     "databricks/system.ai.claude-fable-5-2": {
       "in": 8.00002,
@@ -20171,22 +20003,22 @@
       "out": 40.000029999999995
     },
     "databricks/system.ai.gemini-4-carbon": {
-      "in": 5.00003,
-      "cached": 0.24997,
-      "cache_write": 5.00003,
-      "out": 25.00001
+      "in": 2.49998,
+      "cached": 0.12502,
+      "cache_write": 2.49998,
+      "out": 12.49997
     },
     "databricks/system.ai.gemini-4-hydrogen": {
       "in": 1.87502,
       "cached": 0.09373000000000001,
-      "cache_write": 1.87502,
+      "cache_write": 2.34374,
       "out": 9.375029999999999
     },
     "databricks/system.ai.gemini-4-neon": {
-      "in": 3.7499700000000002,
-      "cached": 0.18753,
-      "cache_write": 3.7499700000000002,
-      "out": 18.74999
+      "in": 3.0,
+      "cached": 0.15,
+      "cache_write": 3.0,
+      "out": 15.0
     },
     "databricks/system.ai.gpt-6-2-astra": {
       "in": 8.00002,
@@ -20200,12 +20032,6 @@
       "cache_write": 2.49998,
       "out": 9.99999
     },
-    "databricks/system.ai.kimi-k3": {
-      "in": 2.99999,
-      "cached": 0.30002,
-      "cache_write": 2.99999,
-      "out": 15.00002
-    },
     "davinci-002": {
       "in": 2.0,
       "cached": 1.0,
@@ -20213,10 +20039,10 @@
       "out": 2.0
     },
     "daybreak-blue-latest": {
-      "in": 5.0,
-      "cached": 0.5,
-      "cache_write": 6.25,
-      "out": 30.0
+      "in": 4.0,
+      "cached": 0.39999999999999997,
+      "cache_write": 5.0,
+      "out": 20.0
     },
     "daybreak-red-latest": {
       "in": 12.5,
@@ -21352,12 +21178,6 @@
       "cache_write": 1.0,
       "out": 2.5
     },
-    "deepseek-ai/deepseek-v4-pro-0813": {
-      "in": 1.0,
-      "cached": 0.25,
-      "cache_write": 1.0,
-      "out": 2.5
-    },
     "deepseek-ai/deepseek-v4.1-flash": {
       "in": 0.3,
       "cached": 0.02,
@@ -21369,12 +21189,6 @@
       "cached": 0.02,
       "cache_write": 0.3,
       "out": 0.6
-    },
-    "deepseek-ai/deepseek-v4.1-flash-1017-maas": {
-      "in": 0.3,
-      "cached": 0.006,
-      "cache_write": 0.3,
-      "out": 1.2
     },
     "deepseek-ai/deepseek-v4.1-flash-maas": {
       "in": 0.3,
@@ -21796,12 +21610,6 @@
       "cache_write": 0.3,
       "out": 1.2
     },
-    "deepseek-v4.1-flash-1017-maas": {
-      "in": 0.3,
-      "cached": 0.006,
-      "cache_write": 0.3,
-      "out": 1.2
-    },
     "deepseek-v4.1-flash-260910": {
       "in": 0.3,
       "cached": 0.006,
@@ -22089,18 +21897,6 @@
       "cached": 0.044,
       "cache_write": 1.32,
       "out": 3.9600000000000004
-    },
-    "deepseek/deepseek-v4.1-flash": {
-      "in": 0.33,
-      "cached": 0.032999999999999995,
-      "cache_write": 0.33,
-      "out": 1.3
-    },
-    "deepseek/deepseek-v4.1-flash-1017": {
-      "in": 0.33,
-      "cached": 0.032999999999999995,
-      "cache_write": 0.33,
-      "out": 1.3
     },
     "deepseek/deepseek_v3": {
       "in": 0.89,
@@ -23035,19 +22831,19 @@
     "eu-central-1/amazon.nova-lite-v1:0": {
       "in": 0.078,
       "cached": 0.0195,
-      "cache_write": 0.0,
+      "cache_write": 0.078,
       "out": 0.312
     },
     "eu-central-1/amazon.nova-micro-v1:0": {
       "in": 0.046,
       "cached": 0.0115,
-      "cache_write": 0.0,
+      "cache_write": 0.046,
       "out": 0.184
     },
     "eu-central-1/amazon.nova-pro-v1:0": {
       "in": 1.0499999999999998,
       "cached": 0.26249999999999996,
-      "cache_write": 0.0,
+      "cache_write": 1.0499999999999998,
       "out": 4.199999999999999
     },
     "eu-central-1/anthropic.claude-instant-v1": {
@@ -23077,7 +22873,7 @@
     "eu-central-1/global.amazon.nova-2-lite-v1:0": {
       "in": 0.39,
       "cached": 0.195,
-      "cache_write": 0.0,
+      "cache_write": 0.39,
       "out": 3.27
     },
     "eu-central-1/google.gemma-3-12b-it": {
@@ -23359,19 +23155,19 @@
     "eu-north-1/amazon.nova-lite-v1:0": {
       "in": 0.065,
       "cached": 0.01625,
-      "cache_write": 0.0,
+      "cache_write": 0.065,
       "out": 0.26
     },
     "eu-north-1/amazon.nova-micro-v1:0": {
       "in": 0.038000000000000006,
       "cached": 0.009500000000000001,
-      "cache_write": 0.0,
+      "cache_write": 0.038000000000000006,
       "out": 0.15200000000000002
     },
     "eu-north-1/amazon.nova-pro-v1:0": {
       "in": 0.87,
       "cached": 0.2175,
-      "cache_write": 0.0,
+      "cache_write": 0.87,
       "out": 3.48
     },
     "eu-north-1/deepseek.v3.2": {
@@ -23389,25 +23185,25 @@
     "eu-north-1/eu.amazon.nova-lite-v1:0": {
       "in": 0.065,
       "cached": 0.01625,
-      "cache_write": 0.0,
+      "cache_write": 0.065,
       "out": 0.26
     },
     "eu-north-1/eu.amazon.nova-micro-v1:0": {
       "in": 0.038000000000000006,
       "cached": 0.009500000000000001,
-      "cache_write": 0.0,
+      "cache_write": 0.038000000000000006,
       "out": 0.15200000000000002
     },
     "eu-north-1/eu.amazon.nova-pro-v1:0": {
       "in": 0.87,
       "cached": 0.2175,
-      "cache_write": 0.0,
+      "cache_write": 0.87,
       "out": 3.48
     },
     "eu-north-1/global.amazon.nova-2-lite-v1:0": {
       "in": 0.33,
       "cached": 0.165,
-      "cache_write": 0.0,
+      "cache_write": 0.33,
       "out": 2.7199999999999998
     },
     "eu-north-1/google.gemma-3-12b-it": {
@@ -23587,19 +23383,19 @@
     "eu-south-1/amazon.nova-lite-v1:0": {
       "in": 0.096,
       "cached": 0.024,
-      "cache_write": 0.0,
+      "cache_write": 0.096,
       "out": 0.384
     },
     "eu-south-1/amazon.nova-micro-v1:0": {
       "in": 0.056,
       "cached": 0.014,
-      "cache_write": 0.0,
+      "cache_write": 0.056,
       "out": 0.224
     },
     "eu-south-1/amazon.nova-pro-v1:0": {
       "in": 1.28,
       "cached": 0.32,
-      "cache_write": 0.0,
+      "cache_write": 1.28,
       "out": 5.21
     },
     "eu-south-1/deepseek.v3.2": {
@@ -23617,25 +23413,25 @@
     "eu-south-1/eu.amazon.nova-lite-v1:0": {
       "in": 0.096,
       "cached": 0.024,
-      "cache_write": 0.0,
+      "cache_write": 0.096,
       "out": 0.384
     },
     "eu-south-1/eu.amazon.nova-micro-v1:0": {
       "in": 0.056,
       "cached": 0.014,
-      "cache_write": 0.0,
+      "cache_write": 0.056,
       "out": 0.224
     },
     "eu-south-1/eu.amazon.nova-pro-v1:0": {
       "in": 1.28,
       "cached": 0.32,
-      "cache_write": 0.0,
+      "cache_write": 1.28,
       "out": 5.21
     },
     "eu-south-1/global.amazon.nova-2-lite-v1:0": {
       "in": 0.48100000000000004,
       "cached": 0.24050000000000002,
-      "cache_write": 0.0,
+      "cache_write": 0.48100000000000004,
       "out": 4.1
     },
     "eu-south-1/google.gemma-3-12b-it": {
@@ -23869,19 +23665,19 @@
     "eu-south-2/amazon.nova-lite-v1:0": {
       "in": 0.06599999999999999,
       "cached": 0.016499999999999997,
-      "cache_write": 0.0,
+      "cache_write": 0.06599999999999999,
       "out": 0.26399999999999996
     },
     "eu-south-2/amazon.nova-micro-v1:0": {
       "in": 0.039,
       "cached": 0.00975,
-      "cache_write": 0.0,
+      "cache_write": 0.039,
       "out": 0.156
     },
     "eu-south-2/amazon.nova-pro-v1:0": {
       "in": 0.88,
       "cached": 0.22,
-      "cache_write": 0.0,
+      "cache_write": 0.88,
       "out": 3.52
     },
     "eu-south-2/eu.amazon.nova-2-lite-v1:0": {
@@ -23893,25 +23689,25 @@
     "eu-south-2/eu.amazon.nova-lite-v1:0": {
       "in": 0.06599999999999999,
       "cached": 0.016499999999999997,
-      "cache_write": 0.0,
+      "cache_write": 0.06599999999999999,
       "out": 0.26399999999999996
     },
     "eu-south-2/eu.amazon.nova-micro-v1:0": {
       "in": 0.039,
       "cached": 0.00975,
-      "cache_write": 0.0,
+      "cache_write": 0.039,
       "out": 0.156
     },
     "eu-south-2/eu.amazon.nova-pro-v1:0": {
       "in": 0.88,
       "cached": 0.22,
-      "cache_write": 0.0,
+      "cache_write": 0.88,
       "out": 3.52
     },
     "eu-south-2/global.amazon.nova-2-lite-v1:0": {
       "in": 0.33,
       "cached": 0.165,
-      "cache_write": 0.0,
+      "cache_write": 0.33,
       "out": 2.75
     },
     "eu-west-1/amazon.nova-2-lite-v1:0": {
@@ -23923,19 +23719,19 @@
     "eu-west-1/amazon.nova-lite-v1:0": {
       "in": 0.06899999999999999,
       "cached": 0.017249999999999998,
-      "cache_write": 0.0,
+      "cache_write": 0.06899999999999999,
       "out": 0.27599999999999997
     },
     "eu-west-1/amazon.nova-micro-v1:0": {
       "in": 0.04,
       "cached": 0.01,
-      "cache_write": 0.0,
+      "cache_write": 0.04,
       "out": 0.16
     },
     "eu-west-1/amazon.nova-pro-v1:0": {
       "in": 0.9199999999999999,
       "cached": 0.22999999999999998,
-      "cache_write": 0.0,
+      "cache_write": 0.9199999999999999,
       "out": 3.6799999999999997
     },
     "eu-west-1/deepseek.v3.2": {
@@ -23953,19 +23749,19 @@
     "eu-west-1/eu.amazon.nova-lite-v1:0": {
       "in": 0.06899999999999999,
       "cached": 0.017249999999999998,
-      "cache_write": 0.0,
+      "cache_write": 0.06899999999999999,
       "out": 0.27599999999999997
     },
     "eu-west-1/eu.amazon.nova-micro-v1:0": {
       "in": 0.04,
       "cached": 0.01,
-      "cache_write": 0.0,
+      "cache_write": 0.04,
       "out": 0.16
     },
     "eu-west-1/eu.amazon.nova-pro-v1:0": {
       "in": 0.9199999999999999,
       "cached": 0.22999999999999998,
-      "cache_write": 0.0,
+      "cache_write": 0.9199999999999999,
       "out": 3.6799999999999997
     },
     "eu-west-1/eu.meta.llama3-2-1b-instruct-v1:0": {
@@ -23983,7 +23779,7 @@
     "eu-west-1/global.amazon.nova-2-lite-v1:0": {
       "in": 0.33999999999999997,
       "cached": 0.16999999999999998,
-      "cache_write": 0.0,
+      "cache_write": 0.33999999999999997,
       "out": 2.87
     },
     "eu-west-1/google.gemma-3-12b-it": {
@@ -24253,19 +24049,19 @@
     "eu-west-2/amazon.nova-lite-v1:0": {
       "in": 0.08399999999999999,
       "cached": 0.041999999999999996,
-      "cache_write": 0.0,
+      "cache_write": 0.08399999999999999,
       "out": 0.33599999999999997
     },
     "eu-west-2/amazon.nova-micro-v1:0": {
       "in": 0.049,
       "cached": 0.0245,
-      "cache_write": 0.0,
+      "cache_write": 0.049,
       "out": 0.196
     },
     "eu-west-2/amazon.nova-pro-v1:0": {
       "in": 1.13,
       "cached": 0.565,
-      "cache_write": 0.0,
+      "cache_write": 1.13,
       "out": 4.52
     },
     "eu-west-2/deepseek.v3-v1:0": {
@@ -24289,7 +24085,7 @@
     "eu-west-2/global.amazon.nova-2-lite-v1:0": {
       "in": 0.42,
       "cached": 0.21,
-      "cache_write": 0.0,
+      "cache_write": 0.42,
       "out": 3.52
     },
     "eu-west-2/google.gemma-3-12b-it": {
@@ -24577,19 +24373,19 @@
     "eu-west-3/amazon.nova-lite-v1:0": {
       "in": 0.088,
       "cached": 0.022,
-      "cache_write": 0.0,
+      "cache_write": 0.088,
       "out": 0.352
     },
     "eu-west-3/amazon.nova-micro-v1:0": {
       "in": 0.052000000000000005,
       "cached": 0.013000000000000001,
-      "cache_write": 0.0,
+      "cache_write": 0.052000000000000005,
       "out": 0.20800000000000002
     },
     "eu-west-3/amazon.nova-pro-v1:0": {
       "in": 1.18,
       "cached": 0.295,
-      "cache_write": 0.0,
+      "cache_write": 1.18,
       "out": 4.72
     },
     "eu-west-3/eu.amazon.nova-2-lite-v1:0": {
@@ -24601,19 +24397,19 @@
     "eu-west-3/eu.amazon.nova-lite-v1:0": {
       "in": 0.088,
       "cached": 0.022,
-      "cache_write": 0.0,
+      "cache_write": 0.088,
       "out": 0.352
     },
     "eu-west-3/eu.amazon.nova-micro-v1:0": {
       "in": 0.052000000000000005,
       "cached": 0.013000000000000001,
-      "cache_write": 0.0,
+      "cache_write": 0.052000000000000005,
       "out": 0.20800000000000002
     },
     "eu-west-3/eu.amazon.nova-pro-v1:0": {
       "in": 1.18,
       "cached": 0.295,
-      "cache_write": 0.0,
+      "cache_write": 1.18,
       "out": 4.72
     },
     "eu-west-3/eu.meta.llama3-2-3b-instruct-v1:0": {
@@ -24625,7 +24421,7 @@
     "eu-west-3/global.amazon.nova-2-lite-v1:0": {
       "in": 0.44,
       "cached": 0.22,
-      "cache_write": 0.0,
+      "cache_write": 0.44,
       "out": 3.69
     },
     "eu-west-3/meta.llama3-2-1b-instruct-v1:0": {
@@ -24661,31 +24457,31 @@
     "eu.amazon.nova-2-lite-v1:0": {
       "in": 0.429,
       "cached": 0.10725,
-      "cache_write": 0.0,
+      "cache_write": 0.429,
       "out": 3.597
     },
     "eu.amazon.nova-2-pro-preview-20251202-v1:0": {
       "in": 1.375,
       "cached": 0.34375,
-      "cache_write": 0.0,
+      "cache_write": 1.375,
       "out": 11.0
     },
     "eu.amazon.nova-lite-v1:0": {
       "in": 0.078,
       "cached": 0.0195,
-      "cache_write": 0.0,
+      "cache_write": 0.078,
       "out": 0.312
     },
     "eu.amazon.nova-micro-v1:0": {
       "in": 0.046,
       "cached": 0.0115,
-      "cache_write": 0.0,
+      "cache_write": 0.046,
       "out": 0.184
     },
     "eu.amazon.nova-pro-v1:0": {
       "in": 1.0499999999999998,
       "cached": 0.26249999999999996,
-      "cache_write": 0.0,
+      "cache_write": 1.0499999999999998,
       "out": 4.199999999999999
     },
     "eu.anthropic.claude-3-5-haiku-20241022-v1:0": {
@@ -24879,12 +24675,6 @@
       "cached": 0.0,
       "cache_write": 0.0,
       "out": 7.5
-    },
-    "eu/Microsoft-Decision-1.1": {
-      "in": 0.049999999999999996,
-      "cached": 0.024999999999999998,
-      "cache_write": 0.049999999999999996,
-      "out": 0.0
     },
     "eu/codex-mini": {
       "in": 1.6500000000000001,
@@ -25191,18 +24981,6 @@
       "cached": 0.12,
       "cache_write": 3.0,
       "out": 12.0
-    },
-    "eu/grok-4-1-fast-non-reasoning": {
-      "in": 0.22,
-      "cached": 0.11,
-      "cache_write": 0.22,
-      "out": 0.55
-    },
-    "eu/grok-4-1-fast-reasoning": {
-      "in": 0.22,
-      "cached": 0.11,
-      "cache_write": 0.22,
-      "out": 0.55
     },
     "eu/o1": {
       "in": 16.5,
@@ -26061,12 +25839,6 @@
       "cached": 0.16999999999999998,
       "cache_write": 1.0,
       "out": 4.05
-    },
-    "fireworks_ai/accounts/fireworks/models/inkling-2-mini": {
-      "in": 0.15,
-      "cached": 0.015,
-      "cache_write": 0.15,
-      "out": 0.5
     },
     "fireworks_ai/accounts/fireworks/models/inkling-2-small": {
       "in": 0.3,
@@ -27335,10 +27107,10 @@
       "out": 22.5
     },
     "fireworks_ai/accounts/fireworks/routers/kimi-k3-spot": {
-      "in": 1.5,
-      "cached": 0.15,
-      "cache_write": 1.5,
-      "out": 7.5
+      "in": 2.0999999999999996,
+      "cached": 0.21,
+      "cache_write": 2.0999999999999996,
+      "out": 10.5
     },
     "fireworks_ai/accounts/fireworks/routers/kimi-k3-us": {
       "in": 4.5,
@@ -27816,13 +27588,13 @@
     },
     "gemini-2.0-flash": {
       "in": 0.15,
-      "cached": 0.0375,
+      "cached": 0.075,
       "cache_write": 0.15,
       "out": 0.6
     },
     "gemini-2.0-flash-lite": {
       "in": 0.075,
-      "cached": 0.01875,
+      "cached": 0.0375,
       "cache_write": 0.075,
       "out": 0.3
     },
@@ -28115,10 +27887,10 @@
       "out": 4.5
     },
     "gemini-4-argon": {
-      "in": 4.0,
-      "cached": 0.19999999999999998,
-      "cache_write": 4.0,
-      "out": 20.0
+      "in": 2.0,
+      "cached": 0.09999999999999999,
+      "cache_write": 2.0,
+      "out": 10.0
     },
     "gemini-4-argon-cyber-permissive": {
       "in": 4.0,
@@ -28127,10 +27899,10 @@
       "out": 20.0
     },
     "gemini-4-carbon": {
-      "in": 4.0,
-      "cached": 0.19999999999999998,
-      "cache_write": 4.0,
-      "out": 20.0
+      "in": 2.0,
+      "cached": 0.09999999999999999,
+      "cache_write": 2.0,
+      "out": 10.0
     },
     "gemini-4-carbon-cyber-permissive": {
       "in": 4.0,
@@ -28143,12 +27915,6 @@
       "cached": 0.075,
       "cache_write": 1.5,
       "out": 7.5
-    },
-    "gemini-4-live": {
-      "in": 0.75,
-      "cached": 0.375,
-      "cache_write": 0.75,
-      "out": 4.5
     },
     "gemini-4-neon": {
       "in": 3.0,
@@ -28517,28 +28283,22 @@
       "out": 4.5
     },
     "gemini/gemini-4-argon": {
-      "in": 4.0,
-      "cached": 0.19999999999999998,
-      "cache_write": 4.0,
-      "out": 20.0
+      "in": 2.0,
+      "cached": 0.09999999999999999,
+      "cache_write": 2.0,
+      "out": 10.0
     },
     "gemini/gemini-4-carbon": {
-      "in": 4.0,
-      "cached": 0.19999999999999998,
-      "cache_write": 4.0,
-      "out": 20.0
+      "in": 2.0,
+      "cached": 0.09999999999999999,
+      "cache_write": 2.0,
+      "out": 10.0
     },
     "gemini/gemini-4-hydrogen": {
       "in": 1.5,
       "cached": 0.075,
       "cache_write": 1.5,
       "out": 7.5
-    },
-    "gemini/gemini-4-live": {
-      "in": 0.75,
-      "cached": 0.375,
-      "cache_write": 0.75,
-      "out": 4.5
     },
     "gemini/gemini-4-neon": {
       "in": 3.0,
@@ -29045,16 +28805,16 @@
       "out": 3.75
     },
     "github_copilot/gemini-4-argon": {
-      "in": 4.0,
-      "cached": 0.19999999999999998,
-      "cache_write": 4.0,
-      "out": 20.0
+      "in": 2.0,
+      "cached": 0.09999999999999999,
+      "cache_write": 2.0,
+      "out": 10.0
     },
     "github_copilot/gemini-4-carbon": {
-      "in": 4.0,
-      "cached": 0.19999999999999998,
-      "cache_write": 4.0,
-      "out": 20.0
+      "in": 2.0,
+      "cached": 0.09999999999999999,
+      "cache_write": 2.0,
+      "out": 10.0
     },
     "github_copilot/gemini-4-hydrogen": {
       "in": 1.5,
@@ -29165,10 +28925,10 @@
       "out": 10.0
     },
     "github_copilot/gpt-astra-latest": {
-      "in": 8.0,
-      "cached": 0.39999999999999997,
-      "cache_write": 10.0,
-      "out": 40.0
+      "in": 10.0,
+      "cached": 1.0,
+      "cache_write": 12.5,
+      "out": 50.0
     },
     "github_copilot/gpt-luna-latest": {
       "in": 0.09999999999999999,
@@ -29428,12 +29188,6 @@
       "cache_write": 0.0,
       "out": 5.0
     },
-    "glm-5-latest": {
-      "in": 1.4,
-      "cached": 0.14,
-      "cache_write": 1.4,
-      "out": 4.4
-    },
     "glm-5-maas": {
       "in": 1.0,
       "cached": 0.09999999999999999,
@@ -29500,12 +29254,6 @@
       "cache_write": 0.12,
       "out": 0.5
     },
-    "glm-5.3-flash-instant": {
-      "in": 0.19999999999999998,
-      "cached": 0.049999999999999996,
-      "cache_write": 0.19999999999999998,
-      "out": 0.5
-    },
     "glm-5.3-flashx": {
       "in": 0.37,
       "cached": 0.075,
@@ -29516,12 +29264,6 @@
       "in": 1.12,
       "cached": 0.0,
       "cache_write": 1.68,
-      "out": 4.4
-    },
-    "glm-5.3-instant": {
-      "in": 1.4,
-      "cached": 0.26,
-      "cache_write": 1.4,
       "out": 4.4
     },
     "glm-5p1": {
@@ -29656,16 +29398,10 @@
       "cache_write": 0.15,
       "out": 0.6
     },
-    "global.amazon.ergo-1.0": {
-      "in": 1.0,
-      "cached": 0.03,
-      "cache_write": 1.25,
-      "out": 3.0
-    },
     "global.amazon.nova-2-lite-v1:0": {
       "in": 0.3,
       "cached": 0.075,
-      "cache_write": 0.0,
+      "cache_write": 0.3,
       "out": 2.5
     },
     "global.anthropic.claude-fable-5": {
@@ -29819,10 +29555,10 @@
       "out": 1.2
     },
     "global.openai.gpt-5.6-sol": {
-      "in": 5.0,
-      "cached": 0.5,
-      "cache_write": 6.25,
-      "out": 30.0
+      "in": 4.0,
+      "cached": 0.39999999999999997,
+      "cache_write": 5.0,
+      "out": 20.0
     },
     "global.openai.gpt-5.6-terra": {
       "in": 2.0,
@@ -29835,12 +29571,6 @@
       "cached": 1.0,
       "cache_write": 12.5,
       "out": 50.0
-    },
-    "global.openai.gpt-6-cyber": {
-      "in": 20.0,
-      "cached": 2.0,
-      "cache_write": 25.0,
-      "out": 100.0
     },
     "global.openai.gpt-6-luna": {
       "in": 0.09999999999999999,
@@ -29883,18 +29613,6 @@
       "cached": 0.39999999999999997,
       "cache_write": 5.0,
       "out": 20.0
-    },
-    "global.openai.gpt-daybreak-blue-6-luna": {
-      "in": 0.09999999999999999,
-      "cached": 0.01,
-      "cache_write": 0.125,
-      "out": 0.5
-    },
-    "global.openai.gpt-daybreak-blue-6-sol": {
-      "in": 2.0,
-      "cached": 0.19999999999999998,
-      "cache_write": 2.5,
-      "out": 10.0
     },
     "global.twelvelabs.pegasus-1-2-v1:0": {
       "in": 0.0,
@@ -30604,12 +30322,6 @@
       "cache_write": 0.417,
       "out": 1.2505
     },
-    "gmi/tencent/hy4-flash": {
-      "in": 0.07,
-      "cached": 0.003,
-      "cache_write": 0.07,
-      "out": 0.28099999999999997
-    },
     "gmi/tencent/hy4-preview": {
       "in": 0.834,
       "cached": 0.041999999999999996,
@@ -30863,28 +30575,22 @@
       "out": 9.0
     },
     "google/gemini-4-argon": {
-      "in": 4.0,
-      "cached": 0.19999999999999998,
-      "cache_write": 4.0,
-      "out": 20.0
+      "in": 2.0,
+      "cached": 0.09999999999999999,
+      "cache_write": 2.0,
+      "out": 10.0
     },
     "google/gemini-4-carbon": {
-      "in": 4.0,
-      "cached": 0.19999999999999998,
-      "cache_write": 4.0,
-      "out": 20.0
+      "in": 2.0,
+      "cached": 0.09999999999999999,
+      "cache_write": 2.0,
+      "out": 10.0
     },
     "google/gemini-4-hydrogen": {
       "in": 1.5,
       "cached": 0.075,
       "cache_write": 1.5,
       "out": 7.5
-    },
-    "google/gemini-4-neon": {
-      "in": 3.0,
-      "cached": 0.15,
-      "cache_write": 3.0,
-      "out": 15.0
     },
     "google/gemini-embedding-001": {
       "in": 0.15,
@@ -31583,10 +31289,10 @@
       "out": 180.0
     },
     "gpt-5.6": {
-      "in": 5.0,
-      "cached": 0.5,
-      "cache_write": 6.25,
-      "out": 30.0
+      "in": 4.0,
+      "cached": 0.39999999999999997,
+      "cache_write": 5.0,
+      "out": 20.0
     },
     "gpt-5.6-cyber": {
       "in": 12.5,
@@ -31613,10 +31319,10 @@
       "out": 1.621
     },
     "gpt-5.6-sol": {
-      "in": 5.0,
-      "cached": 0.5,
-      "cache_write": 6.25,
-      "out": 30.0
+      "in": 4.0,
+      "cached": 0.39999999999999997,
+      "cache_write": 5.0,
+      "out": 20.0
     },
     "gpt-5.6-sol-2026-07-09": {
       "in": 4.0,
@@ -31775,10 +31481,10 @@
       "out": 10.0
     },
     "gpt-astra-latest": {
-      "in": 8.0,
-      "cached": 0.39999999999999997,
-      "cache_write": 10.0,
-      "out": 40.0
+      "in": 10.0,
+      "cached": 1.0,
+      "cache_write": 12.5,
+      "out": 50.0
     },
     "gpt-audio": {
       "in": 2.5,
@@ -31829,10 +31535,10 @@
       "out": 30.0
     },
     "gpt-daybreak-blue-latest": {
-      "in": 5.0,
-      "cached": 0.5,
-      "cache_write": 6.25,
-      "out": 30.0
+      "in": 4.0,
+      "cached": 0.39999999999999997,
+      "cache_write": 5.0,
+      "out": 20.0
     },
     "gpt-daybreak-red-latest": {
       "in": 12.5,
@@ -31979,10 +31685,10 @@
       "out": 1.2
     },
     "gpt-oss-safeguard-20b": {
-      "in": 0.16999999999999998,
-      "cached": 0.09,
-      "cache_write": 0.16999999999999998,
-      "out": 0.36
+      "in": 0.075,
+      "cached": 0.0375,
+      "cache_write": 0.075,
+      "out": 0.3
     },
     "gpt-oss:120b-cloud": {
       "in": 0.0,
@@ -32711,22 +32417,22 @@
       "out": 0.04
     },
     "groq/openai/gpt-oss-120b": {
-      "in": 0.33,
-      "cached": 0.165,
-      "cache_write": 0.33,
-      "out": 0.71
+      "in": 0.15,
+      "cached": 0.075,
+      "cache_write": 0.15,
+      "out": 0.6
     },
     "groq/openai/gpt-oss-20b": {
-      "in": 0.16999999999999998,
-      "cached": 0.09,
-      "cache_write": 0.16999999999999998,
-      "out": 0.36
+      "in": 0.075,
+      "cached": 0.0375,
+      "cache_write": 0.075,
+      "out": 0.3
     },
     "groq/openai/gpt-oss-safeguard-20b": {
-      "in": 0.16999999999999998,
-      "cached": 0.09,
-      "cache_write": 0.16999999999999998,
-      "out": 0.36
+      "in": 0.075,
+      "cached": 0.0375,
+      "cache_write": 0.075,
+      "out": 0.3
     },
     "groq/qwen/qwen3.8-27b": {
       "in": 0.7999999999999999,
@@ -33169,7 +32875,7 @@
     "il-central-1/global.amazon.nova-2-lite-v1:0": {
       "in": 0.38,
       "cached": 0.19,
-      "cache_write": 0.0,
+      "cache_write": 0.38,
       "out": 3.13
     },
     "image-to-video": {
@@ -33508,12 +33214,6 @@
       "cache_write": 1.0,
       "out": 4.05
     },
-    "inkling-2-mini": {
-      "in": 0.15,
-      "cached": 0.015,
-      "cache_write": 0.15,
-      "out": 0.5
-    },
     "inkling-2-small": {
       "in": 0.3,
       "cached": 0.09999999999999999,
@@ -33694,18 +33394,6 @@
       "cache_write": 0.041999999999999996,
       "out": 0.0
     },
-    "jina-clip-v2": {
-      "in": 0.049999999999999996,
-      "cached": 0.024999999999999998,
-      "cache_write": 0.049999999999999996,
-      "out": 0.0
-    },
-    "jina-embeddings-v3": {
-      "in": 0.049999999999999996,
-      "cached": 0.024999999999999998,
-      "cache_write": 0.049999999999999996,
-      "out": 0.0
-    },
     "jina-embeddings-v5-omni-nano": {
       "in": 0.02,
       "cached": 0.01,
@@ -33742,12 +33430,6 @@
       "cache_write": 0.049999999999999996,
       "out": 0.0
     },
-    "jina-reranker-v3": {
-      "in": 0.049999999999999996,
-      "cached": 0.024999999999999998,
-      "cache_write": 0.049999999999999996,
-      "out": 0.0
-    },
     "jina-reranker-v3.5": {
       "in": 0.049999999999999996,
       "cached": 0.024999999999999998,
@@ -33757,7 +33439,7 @@
     "jp.amazon.nova-2-lite-v1:0": {
       "in": 0.396,
       "cached": 0.099,
-      "cache_write": 0.0,
+      "cache_write": 0.396,
       "out": 3.311
     },
     "jp.anthropic.claude-haiku-4-5-20251001-v1:0": {
@@ -34001,10 +33683,10 @@
       "out": 22.5
     },
     "kimi-k3-spot": {
-      "in": 1.5,
-      "cached": 0.15,
-      "cache_write": 1.5,
-      "out": 7.5
+      "in": 2.0999999999999996,
+      "cached": 0.21,
+      "cache_write": 2.0999999999999996,
+      "out": 10.5
     },
     "kimi-k3-us": {
       "in": 4.5,
@@ -35686,90 +35368,6 @@
       "cache_write": 1.4,
       "out": 4.4
     },
-    "lyceum/deepseek/deepseek-v4-flash-0731": {
-      "in": 0.25,
-      "cached": 0.06,
-      "cache_write": 0.25,
-      "out": 0.3
-    },
-    "lyceum/deepseek/deepseek-v4.1-flash": {
-      "in": 0.33,
-      "cached": 0.032999999999999995,
-      "cache_write": 0.33,
-      "out": 1.3
-    },
-    "lyceum/deepseek/deepseek-v4.1-flash-1017": {
-      "in": 0.33,
-      "cached": 0.032999999999999995,
-      "cache_write": 0.33,
-      "out": 1.3
-    },
-    "lyceum/minimax/minimax-m3.1-flash": {
-      "in": 0.3,
-      "cached": 0.075,
-      "cache_write": 0.3,
-      "out": 1.2
-    },
-    "lyceum/moonshotai/kimi-k2.7-code": {
-      "in": 1.25,
-      "cached": 0.31,
-      "cache_write": 1.25,
-      "out": 4.5
-    },
-    "lyceum/moonshotai/kimi-k3.1-pro": {
-      "in": 2.0,
-      "cached": 0.19999999999999998,
-      "cache_write": 2.0,
-      "out": 10.0
-    },
-    "lyceum/qwen/qwen3-embedding-8b": {
-      "in": 0.02,
-      "cached": 0.01,
-      "cache_write": 0.02,
-      "out": 0.0
-    },
-    "lyceum/qwen/qwen3.8-2.4t-a95b": {
-      "in": 2.5,
-      "cached": 0.63,
-      "cache_write": 2.5,
-      "out": 6.0
-    },
-    "lyceum/qwen/qwen3.8-27b": {
-      "in": 0.39999999999999997,
-      "cached": 0.09999999999999999,
-      "cache_write": 0.39999999999999997,
-      "out": 2.4
-    },
-    "lyceum/qwen/qwen3.8-27b-instant": {
-      "in": 0.39999999999999997,
-      "cached": 0.09999999999999999,
-      "cache_write": 0.39999999999999997,
-      "out": 2.4
-    },
-    "lyceum/z-ai/glm-5.3": {
-      "in": 1.4,
-      "cached": 0.26,
-      "cache_write": 1.4,
-      "out": 4.4
-    },
-    "lyceum/z-ai/glm-5.3-flash": {
-      "in": 0.19999999999999998,
-      "cached": 0.049999999999999996,
-      "cache_write": 0.19999999999999998,
-      "out": 0.5
-    },
-    "lyceum/z-ai/glm-5.3-flash-instant": {
-      "in": 0.19999999999999998,
-      "cached": 0.049999999999999996,
-      "cache_write": 0.19999999999999998,
-      "out": 0.5
-    },
-    "lyceum/z-ai/glm-5.3-instant": {
-      "in": 1.4,
-      "cached": 0.26,
-      "cache_write": 1.4,
-      "out": 4.4
-    },
     "lyria-3-clip-preview": {
       "in": 0.0,
       "cached": 0.0,
@@ -37036,12 +36634,6 @@
       "cache_write": 0.3,
       "out": 1.2
     },
-    "minimax/minimax-m3.1-flash": {
-      "in": 0.3,
-      "cached": 0.075,
-      "cache_write": 0.3,
-      "out": 1.2
-    },
     "minimax/speech-02-hd": {
       "in": 100.0,
       "cached": 50.0,
@@ -37338,7 +36930,7 @@
     },
     "mistral-large-4-latest": {
       "in": 0.7,
-      "cached": 0.07,
+      "cached": 0.35,
       "cache_write": 0.7,
       "out": 2.0999999999999996
     },
@@ -37714,12 +37306,6 @@
       "cache_write": 1.4,
       "out": 4.4
     },
-    "mistral/glm-5-latest": {
-      "in": 1.4,
-      "cached": 0.14,
-      "cache_write": 1.4,
-      "out": 4.4
-    },
     "mistral/labs-leanstral-1-5": {
       "in": 0.0,
       "cached": 0.0,
@@ -38012,13 +37598,13 @@
       "in": 0.09999999999999999,
       "cached": 0.01,
       "cache_write": 0.09999999999999999,
-      "out": 0.3
+      "out": 0.39999999999999997
     },
     "mistral/voxtral-small-latest": {
       "in": 0.09999999999999999,
       "cached": 0.01,
       "cache_write": 0.09999999999999999,
-      "out": 0.3
+      "out": 0.39999999999999997
     },
     "mistral/zai-glm-5": {
       "in": 1.4,
@@ -38043,12 +37629,6 @@
       "cached": 0.03,
       "cache_write": 0.15,
       "out": 0.5
-    },
-    "mistral/zai-glm-5-4": {
-      "in": 1.4,
-      "cached": 0.14,
-      "cache_write": 1.4,
-      "out": 4.4
     },
     "mistral/zai-glm-latest": {
       "in": 1.4,
@@ -39064,12 +38644,6 @@
       "cache_write": 0.3,
       "out": 1.2
     },
-    "nebius/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast": {
-      "in": 0.6,
-      "cached": 0.012,
-      "cache_write": 0.6,
-      "out": 2.4
-    },
     "nebius/google/gemma-3-27b-it": {
       "in": 0.09999999999999999,
       "cached": 0.04,
@@ -39255,12 +38829,6 @@
       "cached": 0.03,
       "cache_write": 0.15,
       "out": 0.5
-    },
-    "nebius/zai-org/GLM-5.4": {
-      "in": 1.4,
-      "cached": 0.26,
-      "cache_write": 1.4,
-      "out": 4.4
     },
     "nemotron-3-120b-a12b": {
       "in": 0.5,
@@ -41309,10 +40877,10 @@
       "out": 1.32
     },
     "openai.gpt-5.6-sol": {
-      "in": 5.5,
-      "cached": 0.55,
-      "cache_write": 6.875,
-      "out": 33.0
+      "in": 4.4,
+      "cached": 0.44,
+      "cache_write": 5.5,
+      "out": 22.0
     },
     "openai.gpt-5.6-terra": {
       "in": 2.2,
@@ -41325,12 +40893,6 @@
       "cached": 1.1,
       "cache_write": 13.75,
       "out": 55.0
-    },
-    "openai.gpt-6-cyber": {
-      "in": 22.0,
-      "cached": 2.2,
-      "cache_write": 27.5,
-      "out": 110.0
     },
     "openai.gpt-6-luna": {
       "in": 0.09999999999999999,
@@ -41373,18 +40935,6 @@
       "cached": 0.44,
       "cache_write": 5.5,
       "out": 22.0
-    },
-    "openai.gpt-daybreak-blue-6-luna": {
-      "in": 0.11,
-      "cached": 0.011,
-      "cache_write": 0.1375,
-      "out": 0.55
-    },
-    "openai.gpt-daybreak-blue-6-sol": {
-      "in": 2.2,
-      "cached": 0.22,
-      "cache_write": 2.75,
-      "out": 11.0
     },
     "openai.gpt-oss-120b": {
       "in": 0.15,
@@ -41557,19 +41107,19 @@
     "openai/gpt-5.6-luna": {
       "in": 0.19999999999999998,
       "cached": 0.02,
-      "cache_write": 0.25,
+      "cache_write": 0.19999999999999998,
       "out": 1.2
     },
     "openai/gpt-5.6-sol": {
       "in": 4.0,
       "cached": 0.39999999999999997,
-      "cache_write": 5.0,
+      "cache_write": 4.0,
       "out": 20.0
     },
     "openai/gpt-5.6-terra": {
       "in": 2.0,
       "cached": 0.19999999999999998,
-      "cache_write": 2.5,
+      "cache_write": 2.0,
       "out": 12.0
     },
     "openai/gpt-6-astra": {
@@ -41581,7 +41131,7 @@
     "openai/gpt-6-luna": {
       "in": 0.09999999999999999,
       "cached": 0.01,
-      "cache_write": 0.125,
+      "cache_write": 0.09999999999999999,
       "out": 0.5
     },
     "openai/gpt-6-luna-decisions": {
@@ -41593,13 +41143,13 @@
     "openai/gpt-6-sol": {
       "in": 2.0,
       "cached": 0.19999999999999998,
-      "cache_write": 2.5,
+      "cache_write": 2.0,
       "out": 10.0
     },
     "openai/gpt-6.1-sol": {
       "in": 2.0,
       "cached": 0.09999999999999999,
-      "cache_write": 2.5,
+      "cache_write": 2.0,
       "out": 10.0
     },
     "openai/gpt-6.1-terra": {
@@ -41657,10 +41207,10 @@
       "out": 0.25
     },
     "openai/gpt-oss-safeguard-20b": {
-      "in": 0.16999999999999998,
-      "cached": 0.09,
-      "cache_write": 0.16999999999999998,
-      "out": 0.36
+      "in": 0.075,
+      "cached": 0.0375,
+      "cache_write": 0.075,
+      "out": 0.3
     },
     "openai/o1": {
       "in": 15.0,
@@ -41753,10 +41303,10 @@
       "out": 1.2
     },
     "opencode_go/gemini-4-argon": {
-      "in": 4.0,
-      "cached": 0.19999999999999998,
-      "cache_write": 4.0,
-      "out": 20.0
+      "in": 2.0,
+      "cached": 0.09999999999999999,
+      "cache_write": 2.0,
+      "out": 10.0
     },
     "opencode_go/glm-5.2": {
       "in": 1.4,
@@ -42247,7 +41797,7 @@
     "perplexity/anthropic/claude-fable-5-2": {
       "in": 8.0,
       "cached": 0.19999999999999998,
-      "cache_write": 10.0,
+      "cache_write": 8.0,
       "out": 40.0
     },
     "perplexity/anthropic/claude-haiku-4-5": {
@@ -42259,7 +41809,7 @@
     "perplexity/anthropic/claude-haiku-5-5": {
       "in": 0.09999999999999999,
       "cached": 0.01,
-      "cache_write": 0.125,
+      "cache_write": 0.09999999999999999,
       "out": 0.5
     },
     "perplexity/anthropic/claude-opus-4-5": {
@@ -42295,7 +41845,7 @@
     "perplexity/anthropic/claude-opus-5-5": {
       "in": 4.0,
       "cached": 0.19999999999999998,
-      "cache_write": 5.0,
+      "cache_write": 4.0,
       "out": 20.0
     },
     "perplexity/anthropic/claude-sonnet-4-5": {
@@ -42319,7 +41869,7 @@
     "perplexity/anthropic/claude-sonnet-5-5": {
       "in": 2.0,
       "cached": 0.09999999999999999,
-      "cache_write": 2.5,
+      "cache_write": 2.0,
       "out": 10.0
     },
     "perplexity/codellama-34b-instruct": {
@@ -42413,28 +41963,22 @@
       "out": 3.75
     },
     "perplexity/google/gemini-4-argon": {
-      "in": 4.0,
-      "cached": 0.19999999999999998,
-      "cache_write": 4.0,
-      "out": 20.0
+      "in": 2.0,
+      "cached": 0.09999999999999999,
+      "cache_write": 2.0,
+      "out": 10.0
     },
     "perplexity/google/gemini-4-carbon": {
-      "in": 4.0,
-      "cached": 0.19999999999999998,
-      "cache_write": 4.0,
-      "out": 20.0
+      "in": 2.0,
+      "cached": 0.09999999999999999,
+      "cache_write": 2.0,
+      "out": 10.0
     },
     "perplexity/google/gemini-4-hydrogen": {
       "in": 1.5,
       "cached": 0.075,
       "cache_write": 1.5,
       "out": 7.5
-    },
-    "perplexity/google/gemini-4-neon": {
-      "in": 3.0,
-      "cached": 0.15,
-      "cache_write": 3.0,
-      "out": 15.0
     },
     "perplexity/kimi-k2.7-code": {
       "in": 0.95,
@@ -42559,19 +42103,19 @@
     "perplexity/openai/gpt-5.6-luna": {
       "in": 0.19999999999999998,
       "cached": 0.02,
-      "cache_write": 0.25,
+      "cache_write": 0.19999999999999998,
       "out": 1.2
     },
     "perplexity/openai/gpt-5.6-sol": {
       "in": 4.0,
       "cached": 0.39999999999999997,
-      "cache_write": 5.0,
+      "cache_write": 4.0,
       "out": 20.0
     },
     "perplexity/openai/gpt-5.6-terra": {
       "in": 2.0,
       "cached": 0.19999999999999998,
-      "cache_write": 2.5,
+      "cache_write": 2.0,
       "out": 12.0
     },
     "perplexity/openai/gpt-6-astra": {
@@ -42583,19 +42127,19 @@
     "perplexity/openai/gpt-6-luna": {
       "in": 0.09999999999999999,
       "cached": 0.01,
-      "cache_write": 0.125,
+      "cache_write": 0.09999999999999999,
       "out": 0.5
     },
     "perplexity/openai/gpt-6-sol": {
       "in": 2.0,
       "cached": 0.19999999999999998,
-      "cache_write": 2.5,
+      "cache_write": 2.0,
       "out": 10.0
     },
     "perplexity/openai/gpt-6.1-sol": {
       "in": 2.0,
       "cached": 0.09999999999999999,
-      "cache_write": 2.5,
+      "cache_write": 2.0,
       "out": 10.0
     },
     "perplexity/openai/gpt-6.1-terra": {
@@ -43005,18 +42549,6 @@
       "cached": 0.075,
       "cache_write": 0.75,
       "out": 3.75
-    },
-    "perplexity_orchestrator/google/gemini-4-hydrogen": {
-      "in": 1.5,
-      "cached": 0.075,
-      "cache_write": 1.5,
-      "out": 7.5
-    },
-    "perplexity_orchestrator/google/gemini-4-neon": {
-      "in": 3.0,
-      "cached": 0.15,
-      "cache_write": 3.0,
-      "out": 15.0
     },
     "perplexity_orchestrator/openai/gpt-5": {
       "in": 1.25,
@@ -43745,9 +43277,9 @@
       "out": 1.2
     },
     "qwen.qwen3-next-80b-a3b": {
-      "in": 0.14,
-      "cached": 0.07,
-      "cache_write": 0.14,
+      "in": 0.15,
+      "cached": 0.075,
+      "cache_write": 0.15,
       "out": 1.2
     },
     "qwen.qwen3-next-80b-a3b-instruct": {
@@ -44002,23 +43534,11 @@
       "cache_write": 1.25,
       "out": 3.75
     },
-    "qwen/qwen3.8-2.4t-a95b": {
-      "in": 2.5,
-      "cached": 0.63,
-      "cache_write": 2.5,
-      "out": 6.0
-    },
     "qwen/qwen3.8-27b": {
       "in": 0.29050000000000004,
       "cached": 0.14525000000000002,
       "cache_write": 0.29050000000000004,
       "out": 2.453
-    },
-    "qwen/qwen3.8-27b-instant": {
-      "in": 0.39999999999999997,
-      "cached": 0.09999999999999999,
-      "cache_write": 0.39999999999999997,
-      "out": 2.4
     },
     "qwen/qwen3.8-max": {
       "in": 2.0,
@@ -44854,12 +44374,6 @@
       "cache_write": 0.29050000000000004,
       "out": 2.453
     },
-    "qwen3.8-27b-instant": {
-      "in": 0.39999999999999997,
-      "cached": 0.09999999999999999,
-      "cache_write": 0.39999999999999997,
-      "out": 2.4
-    },
     "qwen3.8-flash": {
       "in": 0.15,
       "cached": 0.016,
@@ -45431,10 +44945,10 @@
       "out": 9.0
     },
     "replicate/google/gemini-4-carbon": {
-      "in": 4.0,
-      "cached": 2.0,
-      "cache_write": 4.0,
-      "out": 20.0
+      "in": 2.0,
+      "cached": 1.0,
+      "cache_write": 2.0,
+      "out": 10.0
     },
     "replicate/ibm-granite/granite-20b-code-instruct-8k": {
       "in": 0.09999999999999999,
@@ -46702,12 +46216,6 @@
       "cache_write": 0.98,
       "out": 3.08
     },
-    "scx-ai/GLM-5.4": {
-      "in": 1.4,
-      "cached": 0.26,
-      "cache_write": 1.4,
-      "out": 4.4
-    },
     "scx-ai/Kimi-K3": {
       "in": 2.83,
       "cached": 0.28,
@@ -47290,12 +46798,6 @@
       "cache_write": 0.19999999999999998,
       "out": 1.15
     },
-    "stepfun-ai/Step-5": {
-      "in": 1.0,
-      "cached": 0.09999999999999999,
-      "cache_write": 1.0,
-      "out": 2.7
-    },
     "stepfun-ai/Step-5-Preview": {
       "in": 1.0,
       "cached": 0.09999999999999999,
@@ -47512,12 +47014,6 @@
       "cache_write": 0.0,
       "out": 0.0
     },
-    "system.ai.amazon-ergo-1-0": {
-      "in": 0.0,
-      "cached": 0.0,
-      "cache_write": 0.0,
-      "out": 0.0
-    },
     "system.ai.claude-fable-5-2": {
       "in": 8.00002,
       "cached": 0.19999,
@@ -47525,22 +47021,22 @@
       "out": 40.000029999999995
     },
     "system.ai.gemini-4-carbon": {
-      "in": 5.00003,
-      "cached": 0.24997,
-      "cache_write": 5.00003,
-      "out": 25.00001
+      "in": 2.49998,
+      "cached": 0.12502,
+      "cache_write": 2.49998,
+      "out": 12.49997
     },
     "system.ai.gemini-4-hydrogen": {
       "in": 1.87502,
       "cached": 0.09373000000000001,
-      "cache_write": 1.87502,
+      "cache_write": 2.34374,
       "out": 9.375029999999999
     },
     "system.ai.gemini-4-neon": {
-      "in": 3.7499700000000002,
-      "cached": 0.18753,
-      "cache_write": 3.7499700000000002,
-      "out": 18.74999
+      "in": 3.0,
+      "cached": 0.15,
+      "cache_write": 3.0,
+      "out": 15.0
     },
     "system.ai.gpt-6-2-astra": {
       "in": 8.00002,
@@ -47553,12 +47049,6 @@
       "cached": 0.10003000000000001,
       "cache_write": 2.49998,
       "out": 9.99999
-    },
-    "system.ai.kimi-k3": {
-      "in": 2.99999,
-      "cached": 0.30002,
-      "cache_write": 2.99999,
-      "out": 15.00002
     },
     "tencent/HunyuanOCR": {
       "in": 0.5,
@@ -47649,12 +47139,6 @@
       "cached": 0.020999999999999998,
       "cache_write": 0.417,
       "out": 1.2505
-    },
-    "tencent/hy4-flash": {
-      "in": 0.07,
-      "cached": 0.003,
-      "cache_write": 0.07,
-      "out": 0.28099999999999997
     },
     "tencent/hy4-preview": {
       "in": 0.417,
@@ -48388,12 +47872,6 @@
       "cache_write": 0.19999999999999998,
       "out": 0.6
     },
-    "together_ai/stepfun-ai/Step-5": {
-      "in": 1.0,
-      "cached": 0.09999999999999999,
-      "cache_write": 1.0,
-      "out": 2.7
-    },
     "together_ai/tencent/Hy4": {
       "in": 0.834,
       "cached": 0.041999999999999996,
@@ -48769,7 +48247,7 @@
     "us-gov-east-1/amazon.nova-pro-v1:0": {
       "in": 0.96,
       "cached": 0.24,
-      "cache_write": 0.0,
+      "cache_write": 0.96,
       "out": 3.84
     },
     "us-gov-east-1/amazon.titan-embed-text-v1": {
@@ -48929,10 +48407,10 @@
       "out": 0.78
     },
     "us-gov-east-1/openai.gpt-5.4": {
-      "in": 3.375,
-      "cached": 0.3375,
-      "cache_write": 3.375,
-      "out": 20.25
+      "in": 3.3000000000000003,
+      "cached": 0.33,
+      "cache_write": 3.3000000000000003,
+      "out": 19.8
     },
     "us-gov-east-1/openai.gpt-5.6-cyber": {
       "in": 16.875,
@@ -48941,16 +48419,16 @@
       "out": 101.25
     },
     "us-gov-east-1/openai.gpt-5.6-luna": {
-      "in": 0.27,
-      "cached": 0.027,
-      "cache_write": 0.3375,
-      "out": 1.6199999999999999
+      "in": 0.26399999999999996,
+      "cached": 0.0264,
+      "cache_write": 0.33,
+      "out": 1.584
     },
     "us-gov-east-1/openai.gpt-5.6-terra": {
-      "in": 2.7,
-      "cached": 0.27,
-      "cache_write": 3.375,
-      "out": 16.2
+      "in": 2.64,
+      "cached": 0.26399999999999996,
+      "cache_write": 3.3000000000000003,
+      "out": 15.840000000000002
     },
     "us-gov-east-1/openai.gpt-oss-120b": {
       "in": 0.18,
@@ -48997,19 +48475,19 @@
     "us-gov-west-1/amazon.nova-lite-v1:0": {
       "in": 0.072,
       "cached": 0.018,
-      "cache_write": 0.0,
+      "cache_write": 0.072,
       "out": 0.288
     },
     "us-gov-west-1/amazon.nova-micro-v1:0": {
       "in": 0.041999999999999996,
       "cached": 0.010499999999999999,
-      "cache_write": 0.0,
+      "cache_write": 0.041999999999999996,
       "out": 0.16799999999999998
     },
     "us-gov-west-1/amazon.nova-pro-v1:0": {
       "in": 0.96,
       "cached": 0.24,
-      "cache_write": 0.0,
+      "cache_write": 0.96,
       "out": 3.84
     },
     "us-gov-west-1/amazon.titan-embed-text-v1": {
@@ -49187,22 +48665,22 @@
       "out": 0.78
     },
     "us-gov-west-1/openai.gpt-5.4": {
-      "in": 3.375,
-      "cached": 0.3375,
-      "cache_write": 3.375,
-      "out": 20.25
+      "in": 3.3000000000000003,
+      "cached": 0.33,
+      "cache_write": 3.3000000000000003,
+      "out": 19.8
     },
     "us-gov-west-1/openai.gpt-5.6-luna": {
-      "in": 0.27,
-      "cached": 0.027,
-      "cache_write": 0.3375,
-      "out": 1.6199999999999999
+      "in": 0.26399999999999996,
+      "cached": 0.0264,
+      "cache_write": 0.33,
+      "out": 1.584
     },
     "us-gov-west-1/openai.gpt-5.6-terra": {
-      "in": 2.7,
-      "cached": 0.27,
-      "cache_write": 3.375,
-      "out": 16.2
+      "in": 2.64,
+      "cached": 0.26399999999999996,
+      "cache_write": 3.3000000000000003,
+      "out": 15.840000000000002
     },
     "us-gov-west-1/openai.gpt-oss-120b": {
       "in": 0.18,
@@ -49331,10 +48809,10 @@
       "out": 0.78
     },
     "us-gov.openai.gpt-5.4": {
-      "in": 3.375,
-      "cached": 0.3375,
-      "cache_write": 3.375,
-      "out": 20.25
+      "in": 3.3000000000000003,
+      "cached": 0.33,
+      "cache_write": 3.3000000000000003,
+      "out": 19.8
     },
     "us-gov.openai.gpt-5.6-cyber": {
       "in": 16.875,
@@ -49343,16 +48821,16 @@
       "out": 101.25
     },
     "us-gov.openai.gpt-5.6-luna": {
-      "in": 0.27,
-      "cached": 0.027,
-      "cache_write": 0.3375,
-      "out": 1.6199999999999999
+      "in": 0.26399999999999996,
+      "cached": 0.0264,
+      "cache_write": 0.33,
+      "out": 1.584
     },
     "us-gov.openai.gpt-5.6-terra": {
-      "in": 2.7,
-      "cached": 0.27,
-      "cache_write": 3.375,
-      "out": 16.2
+      "in": 2.64,
+      "cached": 0.26399999999999996,
+      "cache_write": 3.3000000000000003,
+      "out": 15.840000000000002
     },
     "us-gov.openai.gpt-oss-120b-1:0": {
       "in": 0.18,
@@ -49483,19 +48961,19 @@
     "us-west-1/amazon.nova-lite-v1:0": {
       "in": 0.077,
       "cached": 0.0385,
-      "cache_write": 0.0,
+      "cache_write": 0.077,
       "out": 0.308
     },
     "us-west-1/amazon.nova-pro-v1:0": {
       "in": 1.03,
       "cached": 0.515,
-      "cache_write": 0.0,
+      "cache_write": 1.03,
       "out": 4.12
     },
     "us-west-1/global.amazon.nova-2-lite-v1:0": {
       "in": 0.39,
       "cached": 0.195,
-      "cache_write": 0.0,
+      "cache_write": 0.39,
       "out": 3.21
     },
     "us-west-1/meta.llama3-70b-instruct-v1:0": {
@@ -49519,13 +48997,13 @@
     "us-west-1/us.amazon.nova-lite-v1:0": {
       "in": 0.077,
       "cached": 0.0385,
-      "cache_write": 0.0,
+      "cache_write": 0.077,
       "out": 0.308
     },
     "us-west-1/us.amazon.nova-pro-v1:0": {
       "in": 1.03,
       "cached": 0.515,
-      "cache_write": 0.0,
+      "cache_write": 1.03,
       "out": 4.12
     },
     "us-west-2/amazon.nova-2-5-sonic": {
@@ -49642,40 +49120,34 @@
       "cache_write": 1.0,
       "out": 3.1999999999999997
     },
-    "us.amazon.ergo-1.0": {
-      "in": 1.1,
-      "cached": 0.032999999999999995,
-      "cache_write": 1.375,
-      "out": 3.3000000000000003
-    },
     "us.amazon.nova-2-lite-v1:0": {
       "in": 0.33,
       "cached": 0.0825,
-      "cache_write": 0.0,
+      "cache_write": 0.33,
       "out": 2.75
     },
     "us.amazon.nova-2-pro-preview-20251202-v1:0": {
       "in": 1.375,
       "cached": 0.34375,
-      "cache_write": 0.0,
+      "cache_write": 1.375,
       "out": 11.0
     },
     "us.amazon.nova-lite-v1:0": {
       "in": 0.06,
       "cached": 0.015,
-      "cache_write": 0.0,
+      "cache_write": 0.06,
       "out": 0.24
     },
     "us.amazon.nova-micro-v1:0": {
       "in": 0.035,
       "cached": 0.00875,
-      "cache_write": 0.0,
+      "cache_write": 0.035,
       "out": 0.14
     },
     "us.amazon.nova-pro-v1:0": {
       "in": 0.7999999999999999,
       "cached": 0.19999999999999998,
-      "cache_write": 0.0,
+      "cache_write": 0.7999999999999999,
       "out": 3.1999999999999997
     },
     "us.anthropic.claude-3-5-haiku-20241022-v1:0": {
@@ -49961,10 +49433,10 @@
       "out": 1.32
     },
     "us.openai.gpt-5.6-sol": {
-      "in": 5.5,
-      "cached": 0.55,
-      "cache_write": 6.875,
-      "out": 33.0
+      "in": 4.4,
+      "cached": 0.44,
+      "cache_write": 5.5,
+      "out": 22.0
     },
     "us.openai.gpt-5.6-terra": {
       "in": 2.2,
@@ -49977,12 +49449,6 @@
       "cached": 1.1,
       "cache_write": 13.75,
       "out": 55.0
-    },
-    "us.openai.gpt-6-cyber": {
-      "in": 22.0,
-      "cached": 2.2,
-      "cache_write": 27.5,
-      "out": 110.0
     },
     "us.openai.gpt-6-luna": {
       "in": 0.11,
@@ -50025,18 +49491,6 @@
       "cached": 0.44,
       "cache_write": 5.5,
       "out": 22.0
-    },
-    "us.openai.gpt-daybreak-blue-6-luna": {
-      "in": 0.11,
-      "cached": 0.011,
-      "cache_write": 0.1375,
-      "out": 0.55
-    },
-    "us.openai.gpt-daybreak-blue-6-sol": {
-      "in": 2.2,
-      "cached": 0.22,
-      "cache_write": 2.75,
-      "out": 11.0
     },
     "us.twelvelabs.marengo-embed-2-7-v1:0": {
       "in": 0.0,
@@ -50091,12 +49545,6 @@
       "cached": 0.3432,
       "cache_write": 2.31,
       "out": 5.808
-    },
-    "us/Microsoft-Decision-1.1": {
-      "in": 0.046,
-      "cached": 0.023,
-      "cache_write": 0.046,
-      "out": 0.0
     },
     "us/codex-mini": {
       "in": 1.6500000000000001,
@@ -50445,18 +49893,6 @@
       "cached": 0.06599999999999999,
       "cache_write": 0.66,
       "out": 2.64
-    },
-    "us/grok-4-1-fast-non-reasoning": {
-      "in": 0.22,
-      "cached": 0.11,
-      "cache_write": 0.22,
-      "out": 0.55
-    },
-    "us/grok-4-1-fast-reasoning": {
-      "in": 0.22,
-      "cached": 0.11,
-      "cache_write": 0.22,
-      "out": 0.55
     },
     "us/o1": {
       "in": 16.5,
@@ -51538,12 +50974,6 @@
       "cache_write": 0.56,
       "out": 1.68
     },
-    "vertex_ai/deepseek-ai/deepseek-v4.1-flash-1017-maas": {
-      "in": 0.3,
-      "cached": 0.006,
-      "cache_write": 0.3,
-      "out": 1.2
-    },
     "vertex_ai/deepseek-ai/deepseek-v4.1-flash-maas": {
       "in": 0.3,
       "cached": 0.03,
@@ -51552,13 +50982,13 @@
     },
     "vertex_ai/gemini-2.0-flash": {
       "in": 0.15,
-      "cached": 0.0375,
+      "cached": 0.075,
       "cache_write": 0.15,
       "out": 0.6
     },
     "vertex_ai/gemini-2.0-flash-lite": {
       "in": 0.075,
-      "cached": 0.01875,
+      "cached": 0.0375,
       "cache_write": 0.075,
       "out": 0.3
     },
@@ -51683,9 +51113,9 @@
       "out": 21.0
     },
     "vertex_ai/gemini-3.5-transcribe": {
-      "in": 2.0,
-      "cached": 1.0,
-      "cache_write": 2.0,
+      "in": 0.0,
+      "cached": 0.0,
+      "cache_write": 0.0,
       "out": 12.0
     },
     "vertex_ai/gemini-3.5-transcribe-live": {
@@ -51749,10 +51179,10 @@
       "out": 4.5
     },
     "vertex_ai/gemini-4-argon": {
-      "in": 4.0,
-      "cached": 0.19999999999999998,
-      "cache_write": 4.0,
-      "out": 20.0
+      "in": 2.0,
+      "cached": 0.09999999999999999,
+      "cache_write": 2.0,
+      "out": 10.0
     },
     "vertex_ai/gemini-4-argon-cyber-permissive": {
       "in": 4.0,
@@ -51761,10 +51191,10 @@
       "out": 20.0
     },
     "vertex_ai/gemini-4-carbon": {
-      "in": 4.0,
-      "cached": 0.19999999999999998,
-      "cache_write": 4.0,
-      "out": 20.0
+      "in": 2.0,
+      "cached": 0.09999999999999999,
+      "cache_write": 2.0,
+      "out": 10.0
     },
     "vertex_ai/gemini-4-carbon-cyber-permissive": {
       "in": 4.0,
@@ -52298,13 +51728,13 @@
       "in": 0.09999999999999999,
       "cached": 0.01,
       "cache_write": 0.09999999999999999,
-      "out": 0.3
+      "out": 0.39999999999999997
     },
     "voxtral-small-latest": {
       "in": 0.09999999999999999,
       "cached": 0.01,
       "cache_write": 0.09999999999999999,
-      "out": 0.3
+      "out": 0.39999999999999997
     },
     "voyage-2": {
       "in": 0.09999999999999999,
@@ -52772,7 +52202,7 @@
       "in": 0.13,
       "cached": 0.002,
       "cache_write": 0.13,
-      "out": 0.59
+      "out": 0.65
     },
     "wandb/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
       "in": 0.3,
@@ -53614,30 +53044,6 @@
       "cache_write": 3.0,
       "out": 3.0
     },
-    "z-ai/glm-5.3": {
-      "in": 1.4,
-      "cached": 0.26,
-      "cache_write": 1.4,
-      "out": 4.4
-    },
-    "z-ai/glm-5.3-flash": {
-      "in": 0.19999999999999998,
-      "cached": 0.049999999999999996,
-      "cache_write": 0.19999999999999998,
-      "out": 0.5
-    },
-    "z-ai/glm-5.3-flash-instant": {
-      "in": 0.19999999999999998,
-      "cached": 0.049999999999999996,
-      "cache_write": 0.19999999999999998,
-      "out": 0.5
-    },
-    "z-ai/glm-5.3-instant": {
-      "in": 1.4,
-      "cached": 0.26,
-      "cache_write": 1.4,
-      "out": 4.4
-    },
     "zai-glm-5": {
       "in": 1.4,
       "cached": 0.14,
@@ -53661,12 +53067,6 @@
       "cached": 0.03,
       "cache_write": 0.15,
       "out": 0.5
-    },
-    "zai-glm-5-4": {
-      "in": 1.4,
-      "cached": 0.14,
-      "cache_write": 1.4,
-      "out": 4.4
     },
     "zai-glm-latest": {
       "in": 1.4,
@@ -53775,12 +53175,6 @@
       "cached": 0.02,
       "cache_write": 0.11,
       "out": 0.35
-    },
-    "zai-org/GLM-5.4": {
-      "in": 1.4,
-      "cached": 0.26,
-      "cache_write": 1.4,
-      "out": 4.4
     },
     "zai-org/autoglm-phone-9b-multilingual": {
       "in": 0.035,
